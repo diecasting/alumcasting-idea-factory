@@ -1,6 +1,6 @@
 # Manufacturing Content Opportunity Report
 
-Generated: 2026-11-29T15:16:49.550044+00:00
+Generated: 2026-11-30T18:43:16.183671+00:00
 
 - Raw signals collected: 110
 - Normalized: 110
@@ -28,7 +28,7 @@ Generated: 2026-11-29T15:16:49.550044+00:00
   - troubleshooting language detected
   - technical specificity detected (cnc)
   - no engagement signal
-  - published 3d ago (fresh)
+  - published 4d ago (fresh)
 - Source: rss:https://www.canadianmetalworking.com/rss
 - Published: 2026-11-26T06:00:00-06:00
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/why-your-proven-cnc-programs-still-need-a-toolpath-audit
@@ -117,6 +117,13 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/why-your-proven-cnc-programs-still-need-a-toolpath-audit
 - Matched: cnc, help, why
 
+### [HIGH] CMM software adds support for 5-axis scanning probes
+- Type: quality_problem
+- Relevance score: 0.51
+- Source: rss:https://www.canadianmetalworking.com/rss
+- URL: https://www.canadianmetalworking.com/canadianmetalworking/product/measurement/cmm-software-adds-support-for-5-axis-scanning-probes
+- Matched: 5-axis, inspect
+
 ### [HIGH] Free browser tool nests DXF parts for plasma, laser, and waterjet tables
 - Type: tooling_problem
 - Relevance score: 0.51
@@ -151,10 +158,3 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 - Source: rss:https://www.canadianmetalworking.com/rss
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/cnc-control-features-32-in-touchscreen-ai-assisted-programming
 - Matched: cnc
-
-### [MEDIUM] Double-sided high-feed milling cutter reduces machining time
-- Type: other
-- Relevance score: 0.46
-- Source: rss:https://www.canadianmetalworking.com/rss
-- URL: https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/double-sided-high-feed-milling-cutter-reduces-machining-time
-- Matched: milling

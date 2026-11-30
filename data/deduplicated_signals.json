@@ -9,7 +9,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/double-column-5-axis-milling-machine-features-341-nm-spindle-torque",
     "author": null,
     "published_at": "2026-11-10T14:00:00-06:00",
-    "collected_at": "2026-11-29T15:16:50.736045+00:00",
+    "collected_at": "2026-11-30T18:43:17.443379+00:00",
     "signal_type": "tooling_problem",
     "priority": "high",
     "relevance_score": 0.63,
@@ -21,14 +21,14 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 21.07,
-    "opportunity_score": 26.29,
+    "problem_score": 20.68,
+    "opportunity_score": 26.09,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (5-axis, machin, milling, spindle)",
       "no engagement signal",
-      "published 19d ago (aging)"
+      "published 20d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -44,7 +44,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/metalworking/iscar-canada-adds-two-dipaolo-supplied-cnc-machines-to-new-oakville-demo-centre",
     "author": null,
     "published_at": "2026-11-09T14:00:00-06:00",
-    "collected_at": "2026-11-29T15:16:50.736084+00:00",
+    "collected_at": "2026-11-30T18:43:17.443435+00:00",
     "signal_type": "tooling_problem",
     "priority": "high",
     "relevance_score": 0.57,
@@ -55,14 +55,14 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 20.73,
-    "opportunity_score": 24.61,
+    "problem_score": 20.35,
+    "opportunity_score": 24.43,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (cnc, machin)",
       "no engagement signal",
-      "published 20d ago (aging)"
+      "published 21d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -78,7 +78,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/why-your-proven-cnc-programs-still-need-a-toolpath-audit",
     "author": null,
     "published_at": "2026-11-26T06:00:00-06:00",
-    "collected_at": "2026-11-29T15:16:50.735678+00:00",
+    "collected_at": "2026-11-30T18:43:17.442816+00:00",
     "signal_type": "question",
     "priority": "high",
     "relevance_score": 0.56,
@@ -98,7 +98,7 @@
       "troubleshooting language detected",
       "technical specificity detected (cnc)",
       "no engagement signal",
-      "published 3d ago (fresh)"
+      "published 4d ago (fresh)"
     ],
     "content_brief": {
       "problem": "Why your proven CNC programs still need a toolpath audit",
@@ -173,6 +173,39 @@
     }
   },
   {
+    "id": "f31189d1417dba1f",
+    "source": "rss:https://www.canadianmetalworking.com/rss",
+    "source_type": "rss",
+    "topic": "cnc_machining",
+    "title": "CMM software adds support for 5-axis scanning probes",
+    "text": "CMM software adds support for 5-axis scanning probes. LK Metrology's CAMIO 2026 R1 software adds Renishaw REVO 5-axis scanning support for faster, more flexible CMM inspection.",
+    "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/measurement/cmm-software-adds-support-for-5-axis-scanning-probes",
+    "author": null,
+    "published_at": "2026-11-30T10:00:00-06:00",
+    "collected_at": "2026-11-30T18:43:17.442662+00:00",
+    "signal_type": "quality_problem",
+    "priority": "high",
+    "relevance_score": 0.51,
+    "matched_keywords": [
+      "5-axis",
+      "inspect"
+    ],
+    "engagement": 0,
+    "heat_score": 0.0,
+    "problem_score": 22.0,
+    "opportunity_score": 23.75,
+    "is_problem_signal": false,
+    "opportunity_rank": null,
+    "score_reasons": [
+      "technical specificity detected (5-axis)",
+      "no engagement signal",
+      "published 0d ago (fresh)"
+    ],
+    "content_brief": null,
+    "search_evidence": null,
+    "site_coverage": null
+  },
+  {
     "id": "4b92a808864ed5a8",
     "source": "rss:https://www.canadianmetalworking.com/rss",
     "source_type": "rss",
@@ -182,7 +215,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/automationsoftware/free-browser-tool-nests-dxf-parts-for-plasma-laser-and-waterjet-tables",
     "author": null,
     "published_at": "2026-11-24T08:00:00-06:00",
-    "collected_at": "2026-11-29T15:16:50.735753+00:00",
+    "collected_at": "2026-11-30T18:43:17.442920+00:00",
     "signal_type": "tooling_problem",
     "priority": "high",
     "relevance_score": 0.51,
@@ -199,7 +232,7 @@
     "score_reasons": [
       "technical specificity detected (cnc)",
       "no engagement signal",
-      "published 5d ago (fresh)"
+      "published 6d ago (fresh)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -215,7 +248,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/high-feed-milling-cutter-improves-chip-removal-and-cooling",
     "author": null,
     "published_at": "2026-11-13T14:00:00-06:00",
-    "collected_at": "2026-11-29T15:16:50.735907+00:00",
+    "collected_at": "2026-11-30T18:43:17.443153+00:00",
     "signal_type": "tooling_problem",
     "priority": "high",
     "relevance_score": 0.51,
@@ -225,14 +258,14 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 22.07,
-    "opportunity_score": 23.79,
+    "problem_score": 21.68,
+    "opportunity_score": 23.59,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (cooling, milling)",
       "no engagement signal",
-      "published 16d ago (aging)"
+      "published 17d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -248,7 +281,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/milling-grade-resists-heat-and-built-up-edge-in-difficult-materials",
     "author": null,
     "published_at": "2026-11-03T08:00:00-06:00",
-    "collected_at": "2026-11-29T15:16:50.736297+00:00",
+    "collected_at": "2026-11-30T18:43:17.443756+00:00",
     "signal_type": "material_problem",
     "priority": "high",
     "relevance_score": 0.51,
@@ -258,14 +291,14 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 18.65,
-    "opportunity_score": 22.07,
+    "problem_score": 18.27,
+    "opportunity_score": 21.89,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (coating, machin, milling)",
       "no engagement signal",
-      "published 26d ago (aging)"
+      "published 27d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -281,7 +314,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/fabricating/large-format-5-axis-laser-cutting-cell-accommodates-workpiece-and-fixturing",
     "author": null,
     "published_at": "2026-11-25T12:00:00-06:00",
-    "collected_at": "2026-11-29T15:16:50.735697+00:00",
+    "collected_at": "2026-11-30T18:43:17.442839+00:00",
     "signal_type": "other",
     "priority": "medium",
     "relevance_score": 0.46,
@@ -297,7 +330,7 @@
     "score_reasons": [
       "technical specificity detected (5-axis)",
       "no engagement signal",
-      "published 4d ago (fresh)"
+      "published 5d ago (fresh)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -313,7 +346,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/cnc-control-features-32-in-touchscreen-ai-assisted-programming",
     "author": null,
     "published_at": "2026-10-30T14:00:00-05:00",
-    "collected_at": "2026-11-29T15:16:50.736351+00:00",
+    "collected_at": "2026-11-30T18:43:17.443836+00:00",
     "signal_type": "other",
     "priority": "medium",
     "relevance_score": 0.46,
@@ -322,44 +355,12 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 14.38,
-    "opportunity_score": 18.69,
+    "problem_score": 14.0,
+    "opportunity_score": 18.5,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (cnc)",
-      "no engagement signal",
-      "published 30d ago (aging)"
-    ],
-    "content_brief": null,
-    "search_evidence": null,
-    "site_coverage": null
-  },
-  {
-    "id": "74e2c3657f84b876",
-    "source": "rss:https://www.canadianmetalworking.com/rss",
-    "source_type": "rss",
-    "topic": "cnc_machining",
-    "title": "Double-sided high-feed milling cutter reduces machining time",
-    "text": "Double-sided high-feed milling cutter reduces machining time. KYOCERA has introduced the MFH-Raptor-D, a high-feed milling cutter designed to improve roughing efficiency.",
-    "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/double-sided-high-feed-milling-cutter-reduces-machining-time",
-    "author": null,
-    "published_at": "2026-10-29T08:00:00-05:00",
-    "collected_at": "2026-11-29T15:16:50.736451+00:00",
-    "signal_type": "other",
-    "priority": "medium",
-    "relevance_score": 0.46,
-    "matched_keywords": [
-      "milling"
-    ],
-    "engagement": 0,
-    "heat_score": 0.0,
-    "problem_score": 16.97,
-    "opportunity_score": 19.98,
-    "is_problem_signal": false,
-    "opportunity_rank": null,
-    "score_reasons": [
-      "technical specificity detected (machin, milling)",
       "no engagement signal",
       "published 31d ago (aging)"
     ],
