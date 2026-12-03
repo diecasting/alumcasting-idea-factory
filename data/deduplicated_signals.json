@@ -9,7 +9,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/double-column-5-axis-milling-machine-features-341-nm-spindle-torque",
     "author": null,
     "published_at": "2026-11-10T14:00:00-06:00",
-    "collected_at": "2026-12-02T01:39:07.232037+00:00",
+    "collected_at": "2026-12-03T06:36:24.779005+00:00",
     "signal_type": "tooling_problem",
     "priority": "high",
     "relevance_score": 0.63,
@@ -21,14 +21,14 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 20.25,
-    "opportunity_score": 25.88,
+    "problem_score": 19.85,
+    "opportunity_score": 25.68,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (5-axis, machin, milling, spindle)",
       "no engagement signal",
-      "published 21d ago (aging)"
+      "published 22d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -44,7 +44,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/metalworking/iscar-canada-adds-two-dipaolo-supplied-cnc-machines-to-new-oakville-demo-centre",
     "author": null,
     "published_at": "2026-11-09T14:00:00-06:00",
-    "collected_at": "2026-12-02T01:39:07.232081+00:00",
+    "collected_at": "2026-12-03T06:36:24.779034+00:00",
     "signal_type": "tooling_problem",
     "priority": "high",
     "relevance_score": 0.57,
@@ -55,14 +55,14 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 19.92,
-    "opportunity_score": 24.21,
+    "problem_score": 19.52,
+    "opportunity_score": 24.01,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (cnc, machin)",
       "no engagement signal",
-      "published 22d ago (aging)"
+      "published 23d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -78,7 +78,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/why-your-proven-cnc-programs-still-need-a-toolpath-audit",
     "author": null,
     "published_at": "2026-11-26T06:00:00-06:00",
-    "collected_at": "2026-12-02T01:39:07.231611+00:00",
+    "collected_at": "2026-12-03T06:36:24.778696+00:00",
     "signal_type": "question",
     "priority": "high",
     "relevance_score": 0.56,
@@ -98,7 +98,7 @@
       "troubleshooting language detected",
       "technical specificity detected (cnc)",
       "no engagement signal",
-      "published 6d ago (fresh)"
+      "published 7d ago (fresh)"
     ],
     "content_brief": {
       "problem": "Why your proven CNC programs still need a toolpath audit",
@@ -182,7 +182,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/measurement/cmm-software-adds-support-for-5-axis-scanning-probes",
     "author": null,
     "published_at": "2026-11-30T10:00:00-06:00",
-    "collected_at": "2026-12-02T01:39:07.231509+00:00",
+    "collected_at": "2026-12-03T06:36:24.778629+00:00",
     "signal_type": "quality_problem",
     "priority": "high",
     "relevance_score": 0.51,
@@ -199,7 +199,7 @@
     "score_reasons": [
       "technical specificity detected (5-axis)",
       "no engagement signal",
-      "published 1d ago (fresh)"
+      "published 3d ago (fresh)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -215,7 +215,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/automationsoftware/free-browser-tool-nests-dxf-parts-for-plasma-laser-and-waterjet-tables",
     "author": null,
     "published_at": "2026-11-24T08:00:00-06:00",
-    "collected_at": "2026-12-02T01:39:07.231690+00:00",
+    "collected_at": "2026-12-03T06:36:24.778753+00:00",
     "signal_type": "tooling_problem",
     "priority": "high",
     "relevance_score": 0.51,
@@ -225,14 +225,14 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 21.84,
-    "opportunity_score": 23.67,
+    "problem_score": 21.44,
+    "opportunity_score": 23.47,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (cnc)",
       "no engagement signal",
-      "published 7d ago (aging)"
+      "published 9d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -248,7 +248,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/high-feed-milling-cutter-improves-chip-removal-and-cooling",
     "author": null,
     "published_at": "2026-11-13T14:00:00-06:00",
-    "collected_at": "2026-12-02T01:39:07.231866+00:00",
+    "collected_at": "2026-12-03T06:36:24.778872+00:00",
     "signal_type": "tooling_problem",
     "priority": "high",
     "relevance_score": 0.51,
@@ -258,14 +258,14 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 21.25,
-    "opportunity_score": 23.38,
+    "problem_score": 20.85,
+    "opportunity_score": 23.18,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (cooling, milling)",
       "no engagement signal",
-      "published 18d ago (aging)"
+      "published 19d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -281,7 +281,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/milling-grade-resists-heat-and-built-up-edge-in-difficult-materials",
     "author": null,
     "published_at": "2026-11-03T08:00:00-06:00",
-    "collected_at": "2026-12-02T01:39:07.232328+00:00",
+    "collected_at": "2026-12-03T06:36:24.779200+00:00",
     "signal_type": "material_problem",
     "priority": "high",
     "relevance_score": 0.51,
@@ -291,47 +291,14 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 17.84,
-    "opportunity_score": 21.67,
+    "problem_score": 17.44,
+    "opportunity_score": 21.47,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (coating, machin, milling)",
       "no engagement signal",
-      "published 28d ago (aging)"
-    ],
-    "content_brief": null,
-    "search_evidence": null,
-    "site_coverage": null
-  },
-  {
-    "id": "b00678ef7f8e6e8d",
-    "source": "rss:https://www.engineering.com/feed/",
-    "source_type": "rss",
-    "topic": "casting",
-    "title": "3D Systems secures $9 million aerospace 3D printing order",
-    "text": "3D Systems secures $9 million aerospace 3D printing order. The multi-unit SLA 825 Dual order supports investment casting, while the company expands manufacturing capacity in South Carolina. The post 3D Systems secures $9 million aerospace 3D printing order appeared first on Engineering.com .",
-    "url": "https://www.engineering.com/3d-systems-secures-9-million-aerospace-3d-printing-order/",
-    "author": null,
-    "published_at": "2026-12-01T08:45:47+00:00",
-    "collected_at": "2026-12-02T01:39:06.293032+00:00",
-    "signal_type": "other",
-    "priority": "medium",
-    "relevance_score": 0.52,
-    "matched_keywords": [
-      "casting",
-      "investment cast"
-    ],
-    "engagement": 0,
-    "heat_score": 0.0,
-    "problem_score": 22.0,
-    "opportunity_score": 24.0,
-    "is_problem_signal": false,
-    "opportunity_rank": null,
-    "score_reasons": [
-      "technical specificity detected (casting)",
-      "no engagement signal",
-      "published 1d ago (fresh)"
+      "published 30d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -347,7 +314,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/fabricating/cnc-fibre-laser-available-in-3kw-and-6kw-laser-power-options",
     "author": null,
     "published_at": "2026-12-01T12:00:00-06:00",
-    "collected_at": "2026-12-02T01:39:07.231464+00:00",
+    "collected_at": "2026-12-03T06:36:24.778597+00:00",
     "signal_type": "recommendation",
     "priority": "medium",
     "relevance_score": 0.51,
@@ -364,7 +331,7 @@
     "score_reasons": [
       "technical specificity detected (cnc)",
       "no engagement signal",
-      "published 0d ago (fresh)"
+      "published 2d ago (fresh)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -380,7 +347,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/fabricating/large-format-5-axis-laser-cutting-cell-accommodates-workpiece-and-fixturing",
     "author": null,
     "published_at": "2026-11-25T12:00:00-06:00",
-    "collected_at": "2026-12-02T01:39:07.231628+00:00",
+    "collected_at": "2026-12-03T06:36:24.778708+00:00",
     "signal_type": "other",
     "priority": "medium",
     "relevance_score": 0.46,
@@ -389,46 +356,14 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 22.0,
-    "opportunity_score": 22.5,
+    "problem_score": 21.82,
+    "opportunity_score": 22.41,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (5-axis)",
       "no engagement signal",
-      "published 6d ago (fresh)"
-    ],
-    "content_brief": null,
-    "search_evidence": null,
-    "site_coverage": null
-  },
-  {
-    "id": "d908cf11181806f1",
-    "source": "rss:https://www.canadianmetalworking.com/rss",
-    "source_type": "rss",
-    "topic": "cnc_machining",
-    "title": "CNC control features 32-in. touchscreen, AI-assisted programming",
-    "text": "CNC control features 32-in. touchscreen, AI-assisted programming. Hurco's MAX6 CNC control features a customizable 32-in. 4K touchscreen and ChatCNC AI assistance.",
-    "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/cnc-control-features-32-in-touchscreen-ai-assisted-programming",
-    "author": null,
-    "published_at": "2026-10-30T14:00:00-05:00",
-    "collected_at": "2026-12-02T01:39:07.232388+00:00",
-    "signal_type": "other",
-    "priority": "medium",
-    "relevance_score": 0.46,
-    "matched_keywords": [
-      "cnc"
-    ],
-    "engagement": 0,
-    "heat_score": 0.0,
-    "problem_score": 13.57,
-    "opportunity_score": 18.29,
-    "is_problem_signal": false,
-    "opportunity_rank": null,
-    "score_reasons": [
-      "technical specificity detected (cnc)",
-      "no engagement signal",
-      "published 32d ago (aging)"
+      "published 8d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,

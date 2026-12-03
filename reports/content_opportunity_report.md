@@ -1,18 +1,18 @@
 # Manufacturing Content Opportunity Report
 
-Generated: 2026-12-02T01:39:05.899704+00:00
+Generated: 2026-12-03T06:36:23.562246+00:00
 
 - Raw signals collected: 110
 - Normalized: 110
-- Relevant (after filtering): 11
-- After deduplication: 11
+- Relevant (after filtering): 9
+- After deduplication: 9
 
 ## Problem Signals
 
 - Raw signals: 110
-- Relevant signals: 11
+- Relevant signals: 9
 - Problem signals: 1
-- Problem signal rate: 9.1%
+- Problem signal rate: 11.1%
 
 ## Top Content Opportunities
 
@@ -28,7 +28,7 @@ Generated: 2026-12-02T01:39:05.899704+00:00
   - troubleshooting language detected
   - technical specificity detected (cnc)
   - no engagement signal
-  - published 6d ago (fresh)
+  - published 7d ago (fresh)
 - Source: rss:https://www.canadianmetalworking.com/rss
 - Published: 2026-11-26T06:00:00-06:00
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/why-your-proven-cnc-programs-still-need-a-toolpath-audit
@@ -92,16 +92,7 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 - Problem Coverage: page_existence=unknown; topical_match=unknown; problem_match=unknown; performance=-
   - NOTE: Coverage could not be determined because no site inventory and no first-party GSC page evidence were available. This does NOT mean the topic is uncovered or that no content exists — absence of evidence is not evidence of absence.
 
-## Casting (1)
-
-### [MEDIUM] 3D Systems secures $9 million aerospace 3D printing order
-- Type: other
-- Relevance score: 0.52
-- Source: rss:https://www.engineering.com/feed/
-- URL: https://www.engineering.com/3d-systems-secures-9-million-aerospace-3d-printing-order/
-- Matched: casting, investment cast
-
-## Cnc Machining (10)
+## Cnc Machining (9)
 
 ### [HIGH] Double-column 5-axis milling machine features 341 N·m spindle torque
 - Type: tooling_problem
@@ -167,10 +158,3 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 - Source: rss:https://www.canadianmetalworking.com/rss
 - URL: https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/fabricating/large-format-5-axis-laser-cutting-cell-accommodates-workpiece-and-fixturing
 - Matched: 5-axis
-
-### [MEDIUM] CNC control features 32-in. touchscreen, AI-assisted programming
-- Type: other
-- Relevance score: 0.46
-- Source: rss:https://www.canadianmetalworking.com/rss
-- URL: https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/cnc-control-features-32-in-touchscreen-ai-assisted-programming
-- Matched: cnc
