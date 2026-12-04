@@ -1,34 +1,34 @@
 # Manufacturing Content Opportunity Report
 
-Generated: 2026-12-03T06:36:23.562246+00:00
+Generated: 2026-12-04T14:30:39.679274+00:00
 
 - Raw signals collected: 110
 - Normalized: 110
-- Relevant (after filtering): 9
-- After deduplication: 9
+- Relevant (after filtering): 10
+- After deduplication: 10
 
 ## Problem Signals
 
 - Raw signals: 110
-- Relevant signals: 9
+- Relevant signals: 10
 - Problem signals: 1
-- Problem signal rate: 11.1%
+- Problem signal rate: 10.0%
 
 ## Top Content Opportunities
 
 ### #1 — Why your proven CNC programs still need a toolpath audit
 - Topic: Cnc Machining
 - Signal Type: Question
-- Problem Score: 62.0
+- Problem Score: 61.63
 - Heat Score: 0.0
 - Relevance Score: 56
-- Opportunity Score: 45.0
+- Opportunity Score: 44.81
 - Score Reasons:
   - question detected
   - troubleshooting language detected
   - technical specificity detected (cnc)
   - no engagement signal
-  - published 7d ago (fresh)
+  - published 8d ago (aging)
 - Source: rss:https://www.canadianmetalworking.com/rss
 - Published: 2026-11-26T06:00:00-06:00
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/why-your-proven-cnc-programs-still-need-a-toolpath-audit
@@ -92,7 +92,7 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 - Problem Coverage: page_existence=unknown; topical_match=unknown; problem_match=unknown; performance=-
   - NOTE: Coverage could not be determined because no site inventory and no first-party GSC page evidence were available. This does NOT mean the topic is uncovered or that no content exists — absence of evidence is not evidence of absence.
 
-## Cnc Machining (9)
+## Cnc Machining (10)
 
 ### [HIGH] Double-column 5-axis milling machine features 341 N·m spindle torque
 - Type: tooling_problem
@@ -100,6 +100,13 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 - Source: rss:https://www.canadianmetalworking.com/rss
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/double-column-5-axis-milling-machine-features-341-nm-spindle-torque
 - Matched: 5-axis, milling, spindle, tool
+
+### [HIGH] Barrel conical milling tool combines two geometries for complex profiling
+- Type: tooling_problem
+- Relevance score: 0.57
+- Source: rss:https://www.canadianmetalworking.com/rss
+- URL: https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/barrel-conical-milling-tool-combines-two-geometries-for-complex-profiling
+- Matched: 5-axis, milling, tool
 
 ### [HIGH] ISCAR Canada adds two DiPaolo-supplied CNC machines to new Oakville Demo Centre
 - Type: tooling_problem
@@ -111,7 +118,7 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 ### [HIGH] Why your proven CNC programs still need a toolpath audit
 - Type: question
 - Relevance score: 0.56
-- Problem score: 62.0
+- Problem score: 61.63
 - Opportunity rank: 1
 - Source: rss:https://www.canadianmetalworking.com/rss
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/why-your-proven-cnc-programs-still-need-a-toolpath-audit
