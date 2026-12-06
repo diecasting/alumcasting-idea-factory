@@ -1,6 +1,6 @@
 # Manufacturing Content Opportunity Report
 
-Generated: 2026-12-05T15:21:21.299995+00:00
+Generated: 2026-12-06T15:24:48.880989+00:00
 
 - Raw signals collected: 110
 - Normalized: 110
@@ -19,16 +19,16 @@ Generated: 2026-12-05T15:21:21.299995+00:00
 ### #1 — Why your proven CNC programs still need a toolpath audit
 - Topic: Cnc Machining
 - Signal Type: Question
-- Problem Score: 61.29
+- Problem Score: 60.95
 - Heat Score: 0.0
 - Relevance Score: 56
-- Opportunity Score: 44.65
+- Opportunity Score: 44.48
 - Score Reasons:
   - question detected
   - troubleshooting language detected
   - technical specificity detected (cnc)
   - no engagement signal
-  - published 9d ago (aging)
+  - published 10d ago (aging)
 - Source: rss:https://www.canadianmetalworking.com/rss
 - Published: 2026-11-26T06:00:00-06:00
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/why-your-proven-cnc-programs-still-need-a-toolpath-audit
@@ -88,7 +88,7 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 - Site Coverage: unknown
 - Content Gap Status: unknown
 - Coverage Confidence: unknown
-- Coverage Sources: sitemap
+- Coverage Sources: none
 - Problem Coverage: page_existence=unknown; topical_match=unknown; problem_match=unknown; performance=-
   - NOTE: Coverage could not be determined because no site inventory and no first-party GSC page evidence were available. This does NOT mean the topic is uncovered or that no content exists — absence of evidence is not evidence of absence.
 
@@ -118,7 +118,7 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 ### [HIGH] Why your proven CNC programs still need a toolpath audit
 - Type: question
 - Relevance score: 0.56
-- Problem score: 61.29
+- Problem score: 60.95
 - Opportunity rank: 1
 - Source: rss:https://www.canadianmetalworking.com/rss
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/why-your-proven-cnc-programs-still-need-a-toolpath-audit
