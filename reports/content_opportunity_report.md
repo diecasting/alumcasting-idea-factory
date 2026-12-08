@@ -1,6 +1,6 @@
 # Manufacturing Content Opportunity Report
 
-Generated: 2026-12-07T18:47:36.185527+00:00
+Generated: 2026-12-08T17:52:24.785470+00:00
 
 - Raw signals collected: 110
 - Normalized: 110
@@ -19,16 +19,16 @@ Generated: 2026-12-07T18:47:36.185527+00:00
 ### #1 — Why your proven CNC programs still need a toolpath audit
 - Topic: Cnc Machining
 - Signal Type: Question
-- Problem Score: 60.57
+- Problem Score: 60.25
 - Heat Score: 0.0
 - Relevance Score: 56
-- Opportunity Score: 44.28
+- Opportunity Score: 44.12
 - Score Reasons:
   - question detected
   - troubleshooting language detected
   - technical specificity detected (cnc)
   - no engagement signal
-  - published 11d ago (aging)
+  - published 12d ago (aging)
 - Source: rss:https://www.canadianmetalworking.com/rss
 - Published: 2026-11-26T06:00:00-06:00
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/why-your-proven-cnc-programs-still-need-a-toolpath-audit
@@ -118,7 +118,7 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 ### [HIGH] Why your proven CNC programs still need a toolpath audit
 - Type: question
 - Relevance score: 0.56
-- Problem score: 60.57
+- Problem score: 60.25
 - Opportunity rank: 1
 - Source: rss:https://www.canadianmetalworking.com/rss
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/why-your-proven-cnc-programs-still-need-a-toolpath-audit
