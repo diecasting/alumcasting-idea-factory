@@ -1,98 +1,40 @@
 # Manufacturing Content Opportunity Report
 
-Generated: 2026-12-08T17:52:24.785470+00:00
+Generated: 2026-12-09T20:14:03.734694+00:00
 
 - Raw signals collected: 110
 - Normalized: 110
-- Relevant (after filtering): 10
-- After deduplication: 10
+- Relevant (after filtering): 11
+- After deduplication: 11
 
 ## Problem Signals
 
 - Raw signals: 110
-- Relevant signals: 10
-- Problem signals: 1
-- Problem signal rate: 10.0%
+- Relevant signals: 11
+- Problem signals: 0
+- Problem signal rate: 0.0%
 
 ## Top Content Opportunities
 
-### #1 — Why your proven CNC programs still need a toolpath audit
-- Topic: Cnc Machining
-- Signal Type: Question
-- Problem Score: 60.25
-- Heat Score: 0.0
-- Relevance Score: 56
-- Opportunity Score: 44.12
-- Score Reasons:
-  - question detected
-  - troubleshooting language detected
-  - technical specificity detected (cnc)
-  - no engagement signal
-  - published 12d ago (aging)
-- Source: rss:https://www.canadianmetalworking.com/rss
-- Published: 2026-11-26T06:00:00-06:00
-- URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/why-your-proven-cnc-programs-still-need-a-toolpath-audit
+_No problem signals met the opportunity threshold in this window._
 
 ## Content Opportunity Briefs
 
-### CONTENT OPPORTUNITY #1
-
-- Title: CNC Machining Problem: Causes, Prevention and Solutions
-- Topic: Cnc Machining
-- Signal Type: Question
-- Audience: cnc_machinist
-- Search Intent: informational
-- Problem: Why your proven CNC programs still need a toolpath audit
-- Core Question: How can Why your proven CNC programs still need a toolpath audit be addressed?
-- Content Angle: causes_and_solutions
-- Priority: medium
-- Supporting Questions:
-  1. What causes None during CNC machining?
-  2. How does tool overhang affect None?
-  3. How does cutting speed affect None?
-  4. Can workholding cause None?
-  5. How can None be reduced?
-  6. How is None measured?
-- Suggested Outline:
-  1. Problem overview
-  2. Common causes
-  3. Process-related causes
-  4. Equipment/tooling factors
-  5. How to diagnose the problem
-  6. Prevention methods
-  7. Corrective actions
-  8. Inspection checklist
-  9. Conclusion
-- Source: rss:https://www.canadianmetalworking.com/rss
-- URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/why-your-proven-cnc-programs-still-need-a-toolpath-audit
+_No problem signals met the opportunity threshold in this window._
 
 ## Search Demand Evidence
 
 _First-party Google Search Console (GSC) evidence for the verified property. GSC impressions reflect performance for this property only — they are NOT third-party search volume and must not be read as total market demand. A query absent from GSC only means no matching first-party evidence was retrieved for the property / window._
 
-### CONTENT OPPORTUNITY #1 — Search Demand
-
-- Recommended Title: CNC Machining Problem: Causes, Prevention and Solutions
-- Search Demand Status: unknown
-- GSC Available: no
-- Matching GSC Queries: none
-  - NOTE: No first-party GSC evidence was retrieved (GSC disabled or unavailable). This does NOT imply zero market demand.
+_No problem signals carried GSC search evidence in this run._
 
 ## Site Coverage & Content Gap
 
 _Deterministic site-coverage and content-gap check for problem signals. Coverage is judged from first-party GSC page evidence (when available) and the site sitemap inventory. "unknown" means the evidence required to decide coverage was not available in this run — it is NOT a statement that no content exists or that the topic is uncovered._
 
-### CONTENT OPPORTUNITY #1 — Site Coverage
+_No problem signals carried site-coverage evidence in this run._
 
-- Recommended Title: CNC Machining Problem: Causes, Prevention and Solutions
-- Site Coverage: unknown
-- Content Gap Status: unknown
-- Coverage Confidence: unknown
-- Coverage Sources: sitemap
-- Problem Coverage: page_existence=unknown; topical_match=unknown; problem_match=unknown; performance=-
-  - NOTE: Coverage could not be determined because no site inventory and no first-party GSC page evidence were available. This does NOT mean the topic is uncovered or that no content exists — absence of evidence is not evidence of absence.
-
-## Cnc Machining (10)
+## Cnc Machining (11)
 
 ### [HIGH] Double-column 5-axis milling machine features 341 N·m spindle torque
 - Type: tooling_problem
@@ -118,8 +60,6 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 ### [HIGH] Why your proven CNC programs still need a toolpath audit
 - Type: question
 - Relevance score: 0.56
-- Problem score: 60.25
-- Opportunity rank: 1
 - Source: rss:https://www.canadianmetalworking.com/rss
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/why-your-proven-cnc-programs-still-need-a-toolpath-audit
 - Matched: cnc, help, why
@@ -144,6 +84,13 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 - Source: rss:https://www.canadianmetalworking.com/rss
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/high-feed-milling-cutter-improves-chip-removal-and-cooling
 - Matched: cooling, milling
+
+### [MEDIUM] CNC mill delivers high-speed machining in a compact footprint
+- Type: other
+- Relevance score: 0.58
+- Source: rss:https://www.canadianmetalworking.com/rss
+- URL: https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/cnc-mill-delivers-high-speed-machining-in-a-compact-footprint
+- Matched: cnc, cnc mill, spindle
 
 ### [MEDIUM] CNC fibre laser available in 3kW and 6kW laser power options
 - Type: recommendation
