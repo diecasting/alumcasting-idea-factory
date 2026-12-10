@@ -1,16 +1,16 @@
 # Manufacturing Content Opportunity Report
 
-Generated: 2026-12-09T20:14:03.734694+00:00
+Generated: 2026-12-10T22:10:20.250614+00:00
 
 - Raw signals collected: 110
 - Normalized: 110
-- Relevant (after filtering): 11
-- After deduplication: 11
+- Relevant (after filtering): 12
+- After deduplication: 12
 
 ## Problem Signals
 
 - Raw signals: 110
-- Relevant signals: 11
+- Relevant signals: 12
 - Problem signals: 0
 - Problem signal rate: 0.0%
 
@@ -33,6 +33,15 @@ _No problem signals carried GSC search evidence in this run._
 _Deterministic site-coverage and content-gap check for problem signals. Coverage is judged from first-party GSC page evidence (when available) and the site sitemap inventory. "unknown" means the evidence required to decide coverage was not available in this run — it is NOT a statement that no content exists or that the topic is uncovered._
 
 _No problem signals carried site-coverage evidence in this run._
+
+## Casting (1)
+
+### [HIGH] ExOne acquires CASTFAST to expand casting services
+- Type: tooling_problem
+- Relevance score: 0.51
+- Source: rss:https://www.engineering.com/feed/
+- URL: https://www.engineering.com/exone-acquires-castfast-to-expand-casting-services/
+- Matched: casting, mold
 
 ## Cnc Machining (11)
 
