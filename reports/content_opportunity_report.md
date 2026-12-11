@@ -1,6 +1,6 @@
 # Manufacturing Content Opportunity Report
 
-Generated: 2026-12-10T22:10:20.250614+00:00
+Generated: 2026-12-11T23:01:38.663824+00:00
 
 - Raw signals collected: 110
 - Normalized: 110
@@ -11,39 +11,88 @@ Generated: 2026-12-10T22:10:20.250614+00:00
 
 - Raw signals: 110
 - Relevant signals: 12
-- Problem signals: 0
-- Problem signal rate: 0.0%
+- Problem signals: 1
+- Problem signal rate: 8.3%
 
 ## Top Content Opportunities
 
-_No problem signals met the opportunity threshold in this window._
+### #1 — 5 tips for maximizing 5-axis productivity through better workholding
+- Topic: Cnc Machining
+- Signal Type: Surface Problem
+- Problem Score: 62.0
+- Heat Score: 0.0
+- Relevance Score: 56
+- Opportunity Score: 45.0
+- Score Reasons:
+  - troubleshooting language detected
+  - defect/failure term detected
+  - technical specificity detected (5-axis)
+  - no engagement signal
+  - published 0d ago (fresh)
+- Source: rss:https://www.canadianmetalworking.com/rss
+- Published: 2026-12-11T06:00:00-06:00
+- URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/5-tips-for-maximizing-5-axis-productivity-through-better-workholding
 
 ## Content Opportunity Briefs
 
-_No problem signals met the opportunity threshold in this window._
+### CONTENT OPPORTUNITY #1
+
+- Title: CNC Machining Surface Finish: Causes, Prevention and Solutions
+- Topic: Cnc Machining
+- Signal Type: Surface Problem
+- Audience: cnc_machinist
+- Search Intent: troubleshooting
+- Problem: 5 tips for maximizing 5-axis productivity through better workholding
+- Core Question: How can 5 tips for maximizing 5-axis productivity through better workholding be corrected?
+- Content Angle: defect_prevention
+- Priority: medium
+- Supporting Questions:
+  1. What causes Surface Finish during CNC machining?
+  2. How does tool overhang affect Surface Finish?
+  3. How does cutting speed affect Surface Finish?
+  4. Can workholding cause Surface Finish?
+  5. How can Surface Finish be reduced?
+  6. How does Surface Finish affect surface finish?
+- Suggested Outline:
+  1. Problem overview
+  2. Why the defect forms
+  3. Process-related causes
+  4. Material and application factors
+  5. How to diagnose the defect
+  6. Prevention methods
+  7. Corrective actions
+  8. Inspection checklist
+  9. Conclusion
+- Source: rss:https://www.canadianmetalworking.com/rss
+- URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/5-tips-for-maximizing-5-axis-productivity-through-better-workholding
 
 ## Search Demand Evidence
 
 _First-party Google Search Console (GSC) evidence for the verified property. GSC impressions reflect performance for this property only — they are NOT third-party search volume and must not be read as total market demand. A query absent from GSC only means no matching first-party evidence was retrieved for the property / window._
 
-_No problem signals carried GSC search evidence in this run._
+### CONTENT OPPORTUNITY #1 — Search Demand
+
+- Recommended Title: CNC Machining Surface Finish: Causes, Prevention and Solutions
+- Search Demand Status: unknown
+- GSC Available: no
+- Matching GSC Queries: none
+  - NOTE: No first-party GSC evidence was retrieved (GSC disabled or unavailable). This does NOT imply zero market demand.
 
 ## Site Coverage & Content Gap
 
 _Deterministic site-coverage and content-gap check for problem signals. Coverage is judged from first-party GSC page evidence (when available) and the site sitemap inventory. "unknown" means the evidence required to decide coverage was not available in this run — it is NOT a statement that no content exists or that the topic is uncovered._
 
-_No problem signals carried site-coverage evidence in this run._
+### CONTENT OPPORTUNITY #1 — Site Coverage
 
-## Casting (1)
+- Recommended Title: CNC Machining Surface Finish: Causes, Prevention and Solutions
+- Site Coverage: unknown
+- Content Gap Status: unknown
+- Coverage Confidence: unknown
+- Coverage Sources: sitemap
+- Problem Coverage: page_existence=unknown; topical_match=unknown; problem_match=unknown; performance=-
+  - NOTE: Coverage could not be determined because no site inventory and no first-party GSC page evidence were available. This does NOT mean the topic is uncovered or that no content exists — absence of evidence is not evidence of absence.
 
-### [HIGH] ExOne acquires CASTFAST to expand casting services
-- Type: tooling_problem
-- Relevance score: 0.51
-- Source: rss:https://www.engineering.com/feed/
-- URL: https://www.engineering.com/exone-acquires-castfast-to-expand-casting-services/
-- Matched: casting, mold
-
-## Cnc Machining (11)
+## Cnc Machining (12)
 
 ### [HIGH] Double-column 5-axis milling machine features 341 N·m spindle torque
 - Type: tooling_problem
@@ -65,6 +114,15 @@ _No problem signals carried site-coverage evidence in this run._
 - Source: rss:https://www.canadianmetalworking.com/rss
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/news/metalworking/iscar-canada-adds-two-dipaolo-supplied-cnc-machines-to-new-oakville-demo-centre
 - Matched: cnc, cnc machin, tool
+
+### [HIGH] 5 tips for maximizing 5-axis productivity through better workholding
+- Type: surface_problem
+- Relevance score: 0.56
+- Problem score: 62.0
+- Opportunity rank: 1
+- Source: rss:https://www.canadianmetalworking.com/rss
+- URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/5-tips-for-maximizing-5-axis-productivity-through-better-workholding
+- Matched: 5-axis, finish, surface
 
 ### [HIGH] Why your proven CNC programs still need a toolpath audit
 - Type: question
