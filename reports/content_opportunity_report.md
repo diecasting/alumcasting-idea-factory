@@ -1,6 +1,6 @@
 # Manufacturing Content Opportunity Report
 
-Generated: 2026-12-11T23:01:38.663824+00:00
+Generated: 2026-12-12T21:47:19.513555+00:00
 
 - Raw signals collected: 110
 - Normalized: 110
@@ -28,7 +28,7 @@ Generated: 2026-12-11T23:01:38.663824+00:00
   - defect/failure term detected
   - technical specificity detected (5-axis)
   - no engagement signal
-  - published 0d ago (fresh)
+  - published 1d ago (fresh)
 - Source: rss:https://www.canadianmetalworking.com/rss
 - Published: 2026-12-11T06:00:00-06:00
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/5-tips-for-maximizing-5-axis-productivity-through-better-workholding
