@@ -1,18 +1,18 @@
 # Manufacturing Content Opportunity Report
 
-Generated: 2026-12-15T00:58:23.882350+00:00
+Generated: 2026-12-16T02:01:58.774486+00:00
 
 - Raw signals collected: 110
 - Normalized: 110
-- Relevant (after filtering): 12
-- After deduplication: 12
+- Relevant (after filtering): 13
+- After deduplication: 13
 
 ## Problem Signals
 
 - Raw signals: 110
-- Relevant signals: 12
+- Relevant signals: 13
 - Problem signals: 1
-- Problem signal rate: 8.3%
+- Problem signal rate: 7.7%
 
 ## Top Content Opportunities
 
@@ -28,7 +28,7 @@ Generated: 2026-12-15T00:58:23.882350+00:00
   - defect/failure term detected
   - technical specificity detected (5-axis)
   - no engagement signal
-  - published 4d ago (fresh)
+  - published 5d ago (fresh)
 - Source: rss:https://www.canadianmetalworking.com/rss
 - Published: 2026-12-11T06:00:00-06:00
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/5-tips-for-maximizing-5-axis-productivity-through-better-workholding
@@ -92,7 +92,7 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 - Problem Coverage: page_existence=unknown; topical_match=unknown; problem_match=unknown; performance=-
   - NOTE: Coverage could not be determined because no site inventory and no first-party GSC page evidence were available. This does NOT mean the topic is uncovered or that no content exists — absence of evidence is not evidence of absence.
 
-## Cnc Machining (12)
+## Cnc Machining (13)
 
 ### [HIGH] Double-column 5-axis milling machine features 341 N·m spindle torque
 - Type: tooling_problem
@@ -100,6 +100,13 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 - Source: rss:https://www.canadianmetalworking.com/rss
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/double-column-5-axis-milling-machine-features-341-nm-spindle-torque
 - Matched: 5-axis, milling, spindle, tool
+
+### [HIGH] 5-axis vertical milling machine’s design offers stability
+- Type: question
+- Relevance score: 0.57
+- Source: rss:https://www.canadianmetalworking.com/rss
+- URL: https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/5-axis-vertical-milling-machines-design-offers-stability
+- Matched: 5-axis, help, milling
 
 ### [HIGH] Barrel conical milling tool combines two geometries for complex profiling
 - Type: tooling_problem
