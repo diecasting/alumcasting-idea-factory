@@ -1,18 +1,18 @@
 # Manufacturing Content Opportunity Report
 
-Generated: 2026-12-16T02:01:58.774486+00:00
+Generated: 2026-12-16T16:51:51.027331+00:00
 
 - Raw signals collected: 110
 - Normalized: 110
-- Relevant (after filtering): 13
-- After deduplication: 13
+- Relevant (after filtering): 12
+- After deduplication: 12
 
 ## Problem Signals
 
 - Raw signals: 110
-- Relevant signals: 13
+- Relevant signals: 12
 - Problem signals: 1
-- Problem signal rate: 7.7%
+- Problem signal rate: 8.3%
 
 ## Top Content Opportunities
 
@@ -92,7 +92,7 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 - Problem Coverage: page_existence=unknown; topical_match=unknown; problem_match=unknown; performance=-
   - NOTE: Coverage could not be determined because no site inventory and no first-party GSC page evidence were available. This does NOT mean the topic is uncovered or that no content exists — absence of evidence is not evidence of absence.
 
-## Cnc Machining (13)
+## Cnc Machining (12)
 
 ### [HIGH] Double-column 5-axis milling machine features 341 N·m spindle torque
 - Type: tooling_problem
@@ -114,13 +114,6 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 - Source: rss:https://www.canadianmetalworking.com/rss
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/barrel-conical-milling-tool-combines-two-geometries-for-complex-profiling
 - Matched: 5-axis, milling, tool
-
-### [HIGH] ISCAR Canada adds two DiPaolo-supplied CNC machines to new Oakville Demo Centre
-- Type: tooling_problem
-- Relevance score: 0.57
-- Source: rss:https://www.canadianmetalworking.com/rss
-- URL: https://www.canadianmetalworking.com/canadianmetalworking/news/metalworking/iscar-canada-adds-two-dipaolo-supplied-cnc-machines-to-new-oakville-demo-centre
-- Matched: cnc, cnc machin, tool
 
 ### [HIGH] 5 tips for maximizing 5-axis productivity through better workholding
 - Type: surface_problem
