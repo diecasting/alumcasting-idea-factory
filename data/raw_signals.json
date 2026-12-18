@@ -2,13 +2,85 @@
   {
     "source": "rss:https://www.engineering.com/feed/",
     "source_type": "rss",
+    "external_id": "https://www.engineering.com/?p=153684",
+    "title": "Siemens brings Innexis ANA software to Google Cloud",
+    "body": "The beta deployment uses Google Axion processors to help distributed teams validate Arm-based automotive software before hardware is available. The post Siemens brings Innexis ANA software to Google Cloud appeared first on Engineering.com .",
+    "url": "https://www.engineering.com/siemens-brings-innexis-ana-software-to-google-cloud/",
+    "author": null,
+    "published_at": "2026-12-18T10:06:06+00:00",
+    "collected_at": "2026-12-18T12:14:22.936835+00:00",
+    "engagement": 0
+  },
+  {
+    "source": "rss:https://www.engineering.com/feed/",
+    "source_type": "rss",
+    "external_id": "https://www.engineering.com/?p=153682",
+    "title": "Deloitte acquires Thinktiv to expand private equity services",
+    "body": "The deal adds AI-enabled product strategy and commercial growth capabilities for software and technology companies. The post Deloitte acquires Thinktiv to expand private equity services appeared first on Engineering.com .",
+    "url": "https://www.engineering.com/deloitte-acquires-thinktiv-to-expand-private-equity-services/",
+    "author": null,
+    "published_at": "2026-12-18T09:50:56+00:00",
+    "collected_at": "2026-12-18T12:14:22.936864+00:00",
+    "engagement": 0
+  },
+  {
+    "source": "rss:https://www.engineering.com/feed/",
+    "source_type": "rss",
+    "external_id": "https://www.engineering.com/?p=153677",
+    "title": "Emerson and SOCAR sign strategic cooperation agreement",
+    "body": "The companies will explore automation, digital twins, emissions reduction and employee training across Azerbaijan's energy sector. The post Emerson and SOCAR sign strategic cooperation agreement appeared first on Engineering.com .",
+    "url": "https://www.engineering.com/emerson-and-socar-sign-strategic-cooperation-agreement/",
+    "author": null,
+    "published_at": "2026-12-18T09:42:56+00:00",
+    "collected_at": "2026-12-18T12:14:22.936879+00:00",
+    "engagement": 0
+  },
+  {
+    "source": "rss:https://www.engineering.com/feed/",
+    "source_type": "rss",
+    "external_id": "https://www.engineering.com/?p=153675",
+    "title": "Keysight opens EU Cyber Resilience Act certification body",
+    "body": "The Delft-based unit is pursuing ISO accreditation to assess products with digital elements under the EU regulation. The post Keysight opens EU Cyber Resilience Act certification body appeared first on Engineering.com .",
+    "url": "https://www.engineering.com/keysight-opens-eu-cyber-resilience-act-certification-body/",
+    "author": null,
+    "published_at": "2026-12-18T09:34:16+00:00",
+    "collected_at": "2026-12-18T12:14:22.936893+00:00",
+    "engagement": 0
+  },
+  {
+    "source": "rss:https://www.engineering.com/feed/",
+    "source_type": "rss",
+    "external_id": "https://www.engineering.com/?p=153673",
+    "title": "Honeywell launches BIOSIV adsorbent for biogas upgrading",
+    "body": "The new technology aims to boost India's domestic CBG production and reduce reliance on imported natural gas. The post Honeywell launches BIOSIV adsorbent for biogas upgrading appeared first on Engineering.com .",
+    "url": "https://www.engineering.com/honeywell-launches-biosiv-adsorbent-for-biogas-upgrading/",
+    "author": null,
+    "published_at": "2026-12-18T09:25:36+00:00",
+    "collected_at": "2026-12-18T12:14:22.936906+00:00",
+    "engagement": 0
+  },
+  {
+    "source": "rss:https://www.engineering.com/feed/",
+    "source_type": "rss",
+    "external_id": "https://www.engineering.com/?p=153667",
+    "title": "The future of additive manufacturing is footwear",
+    "body": "Step changes in 3D printing materials and processes presage a significant industry shift. The post The future of additive manufacturing is footwear appeared first on Engineering.com .",
+    "url": "https://www.engineering.com/the-future-of-additive-manufacturing-is-footwear/",
+    "author": null,
+    "published_at": "2026-12-17T18:40:31+00:00",
+    "collected_at": "2026-12-18T12:14:22.936919+00:00",
+    "engagement": 0
+  },
+  {
+    "source": "rss:https://www.engineering.com/feed/",
+    "source_type": "rss",
     "external_id": "https://www.engineering.com/?p=153661",
     "title": "Hexagon updates QUINDOS with CAD revision workflow",
     "body": "The release adds gear inspection, safety visualization and sensor configuration tools for metrology programs. The post Hexagon updates QUINDOS with CAD revision workflow appeared first on Engineering.com .",
     "url": "https://www.engineering.com/hexagon-updates-quindos-with-cad-revision-workflow/",
     "author": null,
     "published_at": "2026-12-17T11:39:53+00:00",
-    "collected_at": "2026-12-17T12:37:50.644277+00:00",
+    "collected_at": "2026-12-18T12:14:22.936931+00:00",
     "engagement": 0
   },
   {
@@ -20,7 +92,7 @@
     "url": "https://www.engineering.com/aamc-opens-first-u-s-site-for-aviation-additive-manufacturing/",
     "author": null,
     "published_at": "2026-12-17T11:30:27+00:00",
-    "collected_at": "2026-12-17T12:37:50.644300+00:00",
+    "collected_at": "2026-12-18T12:14:22.936959+00:00",
     "engagement": 0
   },
   {
@@ -32,7 +104,7 @@
     "url": "https://www.engineering.com/siemens-and-globalfoundries-advance-emram-production-testing/",
     "author": null,
     "published_at": "2026-12-17T09:00:10+00:00",
-    "collected_at": "2026-12-17T12:37:50.644314+00:00",
+    "collected_at": "2026-12-18T12:14:22.936975+00:00",
     "engagement": 0
   },
   {
@@ -44,79 +116,55 @@
     "url": "https://www.engineering.com/deloitte-and-amd-partner-to-accelerate-enterprise-ai-adoption/",
     "author": null,
     "published_at": "2026-12-17T08:41:30+00:00",
-    "collected_at": "2026-12-17T12:37:50.644325+00:00",
+    "collected_at": "2026-12-18T12:14:22.936988+00:00",
     "engagement": 0
   },
   {
-    "source": "rss:https://www.engineering.com/feed/",
+    "source": "rss:https://www.canadianmetalworking.com/rss",
     "source_type": "rss",
-    "external_id": "https://www.engineering.com/?p=153650",
-    "title": "Octave expands AI capabilities in Reliance NXG QMS",
-    "body": "The cloud-based platform adds dynamic translation, Google Workspace integration, enhanced security controls and accessibility improvements. The post Octave expands AI capabilities in Reliance NXG QMS appeared first on Engineering.com .",
-    "url": "https://www.engineering.com/octave-expands-ai-capabilities-in-reliance-nxg-qms/",
+    "external_id": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/blog/management/ai-is-taking-over-but-what-should-it-take-over",
+    "title": "AI is taking over, but what should it take over?",
+    "body": "There may be infinite possibilities created by AI, but consider where the value is for you.",
+    "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/blog/management/ai-is-taking-over-but-what-should-it-take-over",
     "author": null,
-    "published_at": "2026-12-17T08:38:16+00:00",
-    "collected_at": "2026-12-17T12:37:50.644335+00:00",
+    "published_at": "2026-12-18T06:00:00-06:00",
+    "collected_at": "2026-12-18T12:14:23.390286+00:00",
     "engagement": 0
   },
   {
-    "source": "rss:https://www.engineering.com/feed/",
+    "source": "rss:https://www.canadianmetalworking.com/rss",
     "source_type": "rss",
-    "external_id": "https://www.engineering.com/?p=153646",
-    "title": "Mouser and TI release AI data center eBook",
-    "body": "The publication explores high-speed networking, 800V power distribution, GaN technology and liquid cooling for next-generation data centers. The post Mouser and TI release AI data center eBook appeared first on Engineering.com .",
-    "url": "https://www.engineering.com/mouser-and-ti-release-ai-data-center-ebook/",
+    "external_id": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/automationsoftware/sheet-metal-programming-software-improves-automation-and-production-traceability",
+    "title": "Sheet metal programming software improves automation and production traceability",
+    "body": "Hexagon updates Radan CAD/CAM software to reduce sheet metal programming time, improve traceability and streamline production planning.",
+    "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/automationsoftware/sheet-metal-programming-software-improves-automation-and-production-traceability",
     "author": null,
-    "published_at": "2026-12-17T07:27:52+00:00",
-    "collected_at": "2026-12-17T12:37:50.644348+00:00",
+    "published_at": "2026-12-17T12:00:00-06:00",
+    "collected_at": "2026-12-18T12:14:23.390309+00:00",
     "engagement": 0
   },
   {
-    "source": "rss:https://www.engineering.com/feed/",
+    "source": "rss:https://www.canadianmetalworking.com/rss",
     "source_type": "rss",
-    "external_id": "https://www.engineering.com/?p=153642",
-    "title": "Honeywell and Borouge expand AI collaboration for global sites",
-    "body": "The roadmap will address process optimization, workforce training, operational safety and autonomous control room operations. The post Honeywell and Borouge expand AI collaboration for global sites appeared first on Engineering.com .",
-    "url": "https://www.engineering.com/honeywell-and-borouge-expand-ai-collaboration-for-global-sites/",
+    "external_id": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/additively-manufactured-cassettes-improve-flexibility-in-modular-turning-system",
+    "title": "Additively manufactured cassettes improve flexibility in modular turning system",
+    "body": "Seco Tools has expanded its Seco Capto cassette system with additively manufactured cassettes featuring internal high-pressure coolant channels.",
+    "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/additively-manufactured-cassettes-improve-flexibility-in-modular-turning-system",
     "author": null,
-    "published_at": "2026-12-17T06:48:14+00:00",
-    "collected_at": "2026-12-17T12:37:50.644358+00:00",
+    "published_at": "2026-12-17T10:00:00-06:00",
+    "collected_at": "2026-12-18T12:14:23.390319+00:00",
     "engagement": 0
   },
   {
-    "source": "rss:https://www.engineering.com/feed/",
+    "source": "rss:https://www.canadianmetalworking.com/rss",
     "source_type": "rss",
-    "external_id": "https://www.engineering.com/?p=153635",
-    "title": "A smorgasbord of text-to-CAD, agents, and more AI for engineers",
-    "body": "LexiCAD, HappyCAD, Maple Loop, Bezier, GPT-6.3 Astra, CADtomesh, and Heaviside-2. Bon appétit. The post A smorgasbord of text-to-CAD, agents, and more AI for engineers appeared first on Engineering.com .",
-    "url": "https://www.engineering.com/a-smorgasbord-of-text-to-cad-agents-and-more-ai-for-engineers/",
+    "external_id": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/fabricating/new-features-add-power-flexibility-to-laser-tube-cutting-machine",
+    "title": "New features add power, flexibility to laser tube cutting machine",
+    "body": "TRUMPF is equipping the TruLaser Tube 7000 with new features that expand the laser tube cutting machine’s power, productivity, and range of applications.",
+    "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/fabricating/new-features-add-power-flexibility-to-laser-tube-cutting-machine",
     "author": null,
-    "published_at": "2026-12-16T20:45:47+00:00",
-    "collected_at": "2026-12-17T12:37:50.644388+00:00",
-    "engagement": 0
-  },
-  {
-    "source": "rss:https://www.engineering.com/feed/",
-    "source_type": "rss",
-    "external_id": "https://www.engineering.com/?p=153460",
-    "title": "China Dominates Global Humanoid Robot Production",
-    "body": "The People’s Republic of China leads in global humanoid shipments and demand. The post China Dominates Global Humanoid Robot Production appeared first on Engineering.com .",
-    "url": "https://www.engineering.com/china-dominates-global-humanoid-robot-production/",
-    "author": null,
-    "published_at": "2026-12-16T14:50:00+00:00",
-    "collected_at": "2026-12-17T12:37:50.644409+00:00",
-    "engagement": 0
-  },
-  {
-    "source": "rss:https://www.engineering.com/feed/",
-    "source_type": "rss",
-    "external_id": "https://www.engineering.com/?p=153631",
-    "title": "ENCY Hyper 3 adds AI-assisted robot programming",
-    "body": "The software runs on Windows, macOS and Linux and supports browser-based project sharing and physical robot control. The post ENCY Hyper 3 adds AI-assisted robot programming appeared first on Engineering.com .",
-    "url": "https://www.engineering.com/ency-hyper-3-adds-ai-assisted-robot-programming/",
-    "author": null,
-    "published_at": "2026-12-16T13:45:05+00:00",
-    "collected_at": "2026-12-17T12:37:50.644421+00:00",
+    "published_at": "2026-12-17T08:00:00-06:00",
+    "collected_at": "2026-12-18T12:14:23.390338+00:00",
     "engagement": 0
   },
   {
@@ -128,7 +176,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/tool-module-drills-and-chamfers-in-a-single-pass",
     "author": null,
     "published_at": "2026-12-17T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458217+00:00",
+    "collected_at": "2026-12-18T12:14:23.390348+00:00",
     "engagement": 0
   },
   {
@@ -140,7 +188,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/automationsoftware/report-shows-manufacturers-see-ai-returns-rise-as-infrastructure-readiness-declines",
     "author": null,
     "published_at": "2026-12-16T12:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458233+00:00",
+    "collected_at": "2026-12-18T12:14:23.390357+00:00",
     "engagement": 0
   },
   {
@@ -152,7 +200,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/management/vapor-phase-corrosion-inhibitor-pouch-simplifies-protection-in-large-void-spaces",
     "author": null,
     "published_at": "2026-12-16T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458243+00:00",
+    "collected_at": "2026-12-18T12:14:23.390366+00:00",
     "engagement": 0
   },
   {
@@ -164,7 +212,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/event/welding/welding-and-materials-in-the-nuclear-industry-technical-conference",
     "author": null,
     "published_at": "2026-12-16T09:41:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458251+00:00",
+    "collected_at": "2026-12-18T12:14:23.390376+00:00",
     "engagement": 0
   },
   {
@@ -176,7 +224,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/management/ai-enabled-sourcing-tool-designed-to-help-companies-make-reshoring-decision",
     "author": null,
     "published_at": "2026-12-16T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458258+00:00",
+    "collected_at": "2026-12-18T12:14:23.390385+00:00",
     "engagement": 0
   },
   {
@@ -188,7 +236,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/blog/management/why-year-end-is-a-smart-time-to-add-a-machine-tool",
     "author": null,
     "published_at": "2026-12-16T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458265+00:00",
+    "collected_at": "2026-12-18T12:14:23.390394+00:00",
     "engagement": 0
   },
   {
@@ -200,7 +248,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/metalworking/dn-solutions-heller-restructure-leadership-to-accelerate-global-growth",
     "author": null,
     "published_at": "2026-12-15T14:21:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458272+00:00",
+    "collected_at": "2026-12-18T12:14:23.390402+00:00",
     "engagement": 0
   },
   {
@@ -212,7 +260,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/news/fabricating/trumpf-takes-manufacturing-technology-on-tour-across-north-america",
     "author": null,
     "published_at": "2026-12-15T12:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458280+00:00",
+    "collected_at": "2026-12-18T12:14:23.390411+00:00",
     "engagement": 0
   },
   {
@@ -224,7 +272,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/management/knob-less-quarter-turn-fasteners-provide-positive-locking-for-quick-change-applications",
     "author": null,
     "published_at": "2026-12-15T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458288+00:00",
+    "collected_at": "2026-12-18T12:14:23.390418+00:00",
     "engagement": 0
   },
   {
@@ -236,7 +284,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/news/fabricating/saint-gobain-launches-workforce-development-program",
     "author": null,
     "published_at": "2026-12-15T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458295+00:00",
+    "collected_at": "2026-12-18T12:14:23.390427+00:00",
     "engagement": 0
   },
   {
@@ -248,7 +296,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/5-axis-vertical-milling-machines-design-offers-stability",
     "author": null,
     "published_at": "2026-12-15T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458308+00:00",
+    "collected_at": "2026-12-18T12:14:23.390442+00:00",
     "engagement": 0
   },
   {
@@ -260,7 +308,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/article/fabricating/trumpf-launches-north-american-manufacturing-innovation-tour",
     "author": null,
     "published_at": "2026-12-14T15:57:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458315+00:00",
+    "collected_at": "2026-12-18T12:14:23.390450+00:00",
     "engagement": 0
   },
   {
@@ -272,7 +320,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/metalworking/ctma-introduces-new-name-and-visual-identity",
     "author": null,
     "published_at": "2026-12-14T13:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458322+00:00",
+    "collected_at": "2026-12-18T12:14:23.390458+00:00",
     "engagement": 0
   },
   {
@@ -284,7 +332,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/metalworking/swiss-steel-group-and-canada-nickel-to-establish-steel-partnership",
     "author": null,
     "published_at": "2026-12-14T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458328+00:00",
+    "collected_at": "2026-12-18T12:14:23.390467+00:00",
     "engagement": 0
   },
   {
@@ -296,7 +344,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/article/fabricating/canadas-shift-to-low-carbon-steel-is-underway",
     "author": null,
     "published_at": "2026-12-14T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458335+00:00",
+    "collected_at": "2026-12-18T12:14:23.390475+00:00",
     "engagement": 0
   },
   {
@@ -308,7 +356,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/metalworking/ctma-celebrates-leadership-apprentices-at-its-annual-meeting",
     "author": null,
     "published_at": "2026-12-11T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458347+00:00",
+    "collected_at": "2026-12-18T12:14:23.390486+00:00",
     "engagement": 0
   },
   {
@@ -320,7 +368,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/automationsoftware/estimating-software-includes-3d-modeling-section-cut-linking-page-stitching",
     "author": null,
     "published_at": "2026-12-11T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458354+00:00",
+    "collected_at": "2026-12-18T12:14:23.390494+00:00",
     "engagement": 0
   },
   {
@@ -332,7 +380,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/5-tips-for-maximizing-5-axis-productivity-through-better-workholding",
     "author": null,
     "published_at": "2026-12-11T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458360+00:00",
+    "collected_at": "2026-12-18T12:14:23.390503+00:00",
     "engagement": 0
   },
   {
@@ -344,7 +392,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/fabricating/laser-cutting-systems-support-structural-steel-fabrication-for-data-centres",
     "author": null,
     "published_at": "2026-12-10T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458366+00:00",
+    "collected_at": "2026-12-18T12:14:23.390511+00:00",
     "engagement": 0
   },
   {
@@ -356,7 +404,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/modular-tools-improve-grooving-and-parting-stability",
     "author": null,
     "published_at": "2026-12-10T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458374+00:00",
+    "collected_at": "2026-12-18T12:14:23.390521+00:00",
     "engagement": 0
   },
   {
@@ -368,7 +416,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/cnc-mill-delivers-high-speed-machining-in-a-compact-footprint",
     "author": null,
     "published_at": "2026-12-09T12:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458381+00:00",
+    "collected_at": "2026-12-18T12:14:23.390530+00:00",
     "engagement": 0
   },
   {
@@ -380,7 +428,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/welding/sapphire-lenses-windows-protect-welding-robot-vision-systems",
     "author": null,
     "published_at": "2026-12-09T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458388+00:00",
+    "collected_at": "2026-12-18T12:14:23.390539+00:00",
     "engagement": 0
   },
   {
@@ -392,7 +440,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/management/feddev-ontario-invests-23m-in-15-peel-region-businesses-to-modernize-manufacturing",
     "author": null,
     "published_at": "2026-12-09T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458395+00:00",
+    "collected_at": "2026-12-18T12:14:23.390547+00:00",
     "engagement": 0
   },
   {
@@ -404,7 +452,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/blog/fabricating/watching-the-horizon",
     "author": null,
     "published_at": "2026-12-09T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458403+00:00",
+    "collected_at": "2026-12-18T12:14:23.390554+00:00",
     "engagement": 0
   },
   {
@@ -416,7 +464,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/news/automationsoftware/novarc-valstad-partner-on-adaptive-robotic-welding-for-shipbuilding",
     "author": null,
     "published_at": "2026-12-08T12:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458409+00:00",
+    "collected_at": "2026-12-18T12:14:23.390563+00:00",
     "engagement": 0
   },
   {
@@ -428,7 +476,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/news/fabricating/hitachi-to-reshore-mining-haul-truck-manufacturing-in-ontario",
     "author": null,
     "published_at": "2026-12-08T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458420+00:00",
+    "collected_at": "2026-12-18T12:14:23.390571+00:00",
     "engagement": 0
   },
   {
@@ -440,7 +488,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/welding/autodarkening-helmet-offers-integrated-dual-led-lighting",
     "author": null,
     "published_at": "2026-12-08T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458427+00:00",
+    "collected_at": "2026-12-18T12:14:23.390579+00:00",
     "engagement": 0
   },
   {
@@ -452,7 +500,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/digital-boring-heads-deliver-1-micron-adjustment-accuracy",
     "author": null,
     "published_at": "2026-12-08T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458433+00:00",
+    "collected_at": "2026-12-18T12:14:23.390587+00:00",
     "engagement": 0
   },
   {
@@ -464,7 +512,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/fabricating/cnc-tube-cutterbeveler-offers-eight-axes-for-round-angle-and-h-beam-sections",
     "author": null,
     "published_at": "2026-12-07T12:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458442+00:00",
+    "collected_at": "2026-12-18T12:14:23.390597+00:00",
     "engagement": 0
   },
   {
@@ -476,7 +524,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/management/microcare-appoints-new-director-of-operations",
     "author": null,
     "published_at": "2026-12-07T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458449+00:00",
+    "collected_at": "2026-12-18T12:14:23.390606+00:00",
     "engagement": 0
   },
   {
@@ -488,7 +536,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/metalfinishing/portable-pneumatic-marker-makes-deep-permanent-marks-on-large-steel-parts",
     "author": null,
     "published_at": "2026-12-07T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458455+00:00",
+    "collected_at": "2026-12-18T12:14:23.390613+00:00",
     "engagement": 0
   },
   {
@@ -500,7 +548,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/blog/cuttingtools/year-end-is-a-time-for-reflection",
     "author": null,
     "published_at": "2026-12-07T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458460+00:00",
+    "collected_at": "2026-12-18T12:14:23.390621+00:00",
     "engagement": 0
   },
   {
@@ -512,7 +560,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/cuttingtools/white-paper-examines-how-aerospace-manufacturers-can-meet-rising-production-demand",
     "author": null,
     "published_at": "2026-12-04T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458467+00:00",
+    "collected_at": "2026-12-18T12:14:23.390628+00:00",
     "engagement": 0
   },
   {
@@ -524,7 +572,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/new-orbital-thread-mill-reduces-risk-complexity-in-internal-threading",
     "author": null,
     "published_at": "2026-12-04T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458473+00:00",
+    "collected_at": "2026-12-18T12:14:23.390636+00:00",
     "engagement": 0
   },
   {
@@ -536,7 +584,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/article/fabricating/ai-takes-centre-stage-at-fabtech-2026",
     "author": null,
     "published_at": "2026-12-04T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458480+00:00",
+    "collected_at": "2026-12-18T12:14:23.390646+00:00",
     "engagement": 0
   },
   {
@@ -548,7 +596,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/management/covered-bearing-rollers-offer-multiple-material-size-and-mounting-options",
     "author": null,
     "published_at": "2026-12-03T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458486+00:00",
+    "collected_at": "2026-12-18T12:14:23.390674+00:00",
     "engagement": 0
   },
   {
@@ -560,7 +608,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/barrel-conical-milling-tool-combines-two-geometries-for-complex-profiling",
     "author": null,
     "published_at": "2026-12-03T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458493+00:00",
+    "collected_at": "2026-12-18T12:14:23.390682+00:00",
     "engagement": 0
   },
   {
@@ -572,7 +620,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/news/fabricating/seaspan-acquires-ontario-shipyards",
     "author": null,
     "published_at": "2026-12-02T12:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458499+00:00",
+    "collected_at": "2026-12-18T12:14:23.390691+00:00",
     "engagement": 0
   },
   {
@@ -584,7 +632,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/brass-chuck-jaws-grip-delicate-workpieces-without-marring",
     "author": null,
     "published_at": "2026-12-02T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458506+00:00",
+    "collected_at": "2026-12-18T12:14:23.390701+00:00",
     "engagement": 0
   },
   {
@@ -596,7 +644,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/news/fabricating/wall-colmonoy-appoints-new-leader-for-alloy-products-division-including-edmonton-operations",
     "author": null,
     "published_at": "2026-12-02T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458512+00:00",
+    "collected_at": "2026-12-18T12:14:23.390709+00:00",
     "engagement": 0
   },
   {
@@ -608,7 +656,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/keep-your-coolant-clean",
     "author": null,
     "published_at": "2026-12-02T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458520+00:00",
+    "collected_at": "2026-12-18T12:14:23.390717+00:00",
     "engagement": 0
   },
   {
@@ -620,7 +668,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/management/ontario-manufacturers-eligible-for-up-to-15000-in-technology-adoption-grants",
     "author": null,
     "published_at": "2026-12-01T13:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458527+00:00",
+    "collected_at": "2026-12-18T12:14:23.390727+00:00",
     "engagement": 0
   },
   {
@@ -632,7 +680,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/fabricating/cnc-fibre-laser-available-in-3kw-and-6kw-laser-power-options",
     "author": null,
     "published_at": "2026-12-01T12:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458533+00:00",
+    "collected_at": "2026-12-18T12:14:23.390734+00:00",
     "engagement": 0
   },
   {
@@ -644,7 +692,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/news/management/ford-completes-5-billion-oakville-plant-transformation-begins-super-duty-production",
     "author": null,
     "published_at": "2026-12-01T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458540+00:00",
+    "collected_at": "2026-12-18T12:14:23.390743+00:00",
     "engagement": 0
   },
   {
@@ -656,7 +704,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/solid-carbide-reamers-provide-cost-efficient-hole-finishing",
     "author": null,
     "published_at": "2026-12-01T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458546+00:00",
+    "collected_at": "2026-12-18T12:14:23.390751+00:00",
     "engagement": 0
   },
   {
@@ -668,7 +716,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/blog/welding/why-welding-standards-matter-for-canadas-major-projects",
     "author": null,
     "published_at": "2026-12-01T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458553+00:00",
+    "collected_at": "2026-12-18T12:14:23.390760+00:00",
     "engagement": 0
   },
   {
@@ -680,7 +728,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/measurement/cmm-software-adds-support-for-5-axis-scanning-probes",
     "author": null,
     "published_at": "2026-11-30T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458560+00:00",
+    "collected_at": "2026-12-18T12:14:23.390768+00:00",
     "engagement": 0
   },
   {
@@ -692,7 +740,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/news/management/gm-oshawa-marks-five-years-of-silverado-production-prepares-for-next-generation-hd-trucks",
     "author": null,
     "published_at": "2026-11-30T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458567+00:00",
+    "collected_at": "2026-12-18T12:14:23.390777+00:00",
     "engagement": 0
   },
   {
@@ -704,7 +752,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/blog/management/three-mistakes-to-avoid-when-leasing",
     "author": null,
     "published_at": "2026-11-30T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458573+00:00",
+    "collected_at": "2026-12-18T12:14:23.390785+00:00",
     "engagement": 0
   },
   {
@@ -716,7 +764,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/measurement/handheld-3d-scanners-measure-large-aerospace-components",
     "author": null,
     "published_at": "2026-11-27T12:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458579+00:00",
+    "collected_at": "2026-12-18T12:14:23.390792+00:00",
     "engagement": 0
   },
   {
@@ -728,7 +776,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/welding/rack-systems-combine-multiple-welding-power-sources",
     "author": null,
     "published_at": "2026-11-27T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458587+00:00",
+    "collected_at": "2026-12-18T12:14:23.390804+00:00",
     "engagement": 0
   },
   {
@@ -740,7 +788,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/automationsoftware/lead-tracking-platform-now-ties-google-ads-quote-requests-to-closed-revenue",
     "author": null,
     "published_at": "2026-11-27T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458595+00:00",
+    "collected_at": "2026-12-18T12:14:23.390812+00:00",
     "engagement": 0
   },
   {
@@ -752,7 +800,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/blog/welding/weld-distortion-management",
     "author": null,
     "published_at": "2026-11-27T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458601+00:00",
+    "collected_at": "2026-12-18T12:14:23.390820+00:00",
     "engagement": 0
   },
   {
@@ -764,7 +812,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/metalfinishing/drum-shot-blasting-system-designed-for-heavy-duty-use",
     "author": null,
     "published_at": "2026-11-26T12:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458607+00:00",
+    "collected_at": "2026-12-18T12:14:23.390829+00:00",
     "engagement": 0
   },
   {
@@ -776,7 +824,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/low-profile-carbide-grippers-added-for-kurt-6-inch-vises",
     "author": null,
     "published_at": "2026-11-26T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458615+00:00",
+    "collected_at": "2026-12-18T12:14:23.390839+00:00",
     "engagement": 0
   },
   {
@@ -788,7 +836,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/measurement/welding-gauge-checks-electrode-diameters-material-thicknesses-fillet-weld-sizes",
     "author": null,
     "published_at": "2026-11-26T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458623+00:00",
+    "collected_at": "2026-12-18T12:14:23.390851+00:00",
     "engagement": 0
   },
   {
@@ -800,7 +848,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/why-your-proven-cnc-programs-still-need-a-toolpath-audit",
     "author": null,
     "published_at": "2026-11-26T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458629+00:00",
+    "collected_at": "2026-12-18T12:14:23.390859+00:00",
     "engagement": 0
   },
   {
@@ -812,7 +860,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/management/magellan-aerospace-saab-explore-gripen-manufacturing-opportunities-in-canada",
     "author": null,
     "published_at": "2026-11-25T14:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458637+00:00",
+    "collected_at": "2026-12-18T12:14:23.390867+00:00",
     "engagement": 0
   },
   {
@@ -824,7 +872,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/fabricating/large-format-5-axis-laser-cutting-cell-accommodates-workpiece-and-fixturing",
     "author": null,
     "published_at": "2026-11-25T12:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458643+00:00",
+    "collected_at": "2026-12-18T12:14:23.390875+00:00",
     "engagement": 0
   },
   {
@@ -836,7 +884,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/new-tools-drill-small-precise-holes-deeper",
     "author": null,
     "published_at": "2026-11-25T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458651+00:00",
+    "collected_at": "2026-12-18T12:14:23.390884+00:00",
     "engagement": 0
   },
   {
@@ -848,7 +896,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/welding/semiautomatic-mig-gun-for-everyday-welding-available-in-150-280-amp-versions",
     "author": null,
     "published_at": "2026-11-25T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458657+00:00",
+    "collected_at": "2026-12-18T12:14:23.390891+00:00",
     "engagement": 0
   },
   {
@@ -860,7 +908,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/article/management/a-guide-to-onboarding-internationally-trained-skilled-tradespeople",
     "author": null,
     "published_at": "2026-11-25T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458665+00:00",
+    "collected_at": "2026-12-18T12:14:23.390900+00:00",
     "engagement": 0
   },
   {
@@ -872,7 +920,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/thread-mill-combines-countersinking-and-threading-in-one-operation",
     "author": null,
     "published_at": "2026-11-24T14:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458672+00:00",
+    "collected_at": "2026-12-18T12:14:23.390908+00:00",
     "engagement": 0
   },
   {
@@ -884,7 +932,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/metalworking/anca-taps-new-president-of-americas-business",
     "author": null,
     "published_at": "2026-11-24T12:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458678+00:00",
+    "collected_at": "2026-12-18T12:14:23.390915+00:00",
     "engagement": 0
   },
   {
@@ -896,7 +944,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/automationsoftware/ai-powered-guide-provides-instant-answers-to-manufacturing-software-questions",
     "author": null,
     "published_at": "2026-11-24T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458685+00:00",
+    "collected_at": "2026-12-18T12:14:23.390922+00:00",
     "engagement": 0
   },
   {
@@ -908,7 +956,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/automationsoftware/free-browser-tool-nests-dxf-parts-for-plasma-laser-and-waterjet-tables",
     "author": null,
     "published_at": "2026-11-24T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458692+00:00",
+    "collected_at": "2026-12-18T12:14:23.390932+00:00",
     "engagement": 0
   },
   {
@@ -920,7 +968,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/blog/management/when-ma-deals-disappear-smart-companies-start-partnering",
     "author": null,
     "published_at": "2026-11-24T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458698+00:00",
+    "collected_at": "2026-12-18T12:14:23.390940+00:00",
     "engagement": 0
   },
   {
@@ -932,7 +980,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/metalworking/giant-radio-controlled-buggy-wins-grand-prize-in-metal-supermarkets-contest",
     "author": null,
     "published_at": "2026-11-23T12:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458705+00:00",
+    "collected_at": "2026-12-18T12:14:23.390949+00:00",
     "engagement": 0
   },
   {
@@ -944,7 +992,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/metalfinishing/rubber-cutoff-wheels-include-cooling-patterns-to-reduce-heat-buildup",
     "author": null,
     "published_at": "2026-11-23T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458711+00:00",
+    "collected_at": "2026-12-18T12:14:23.390957+00:00",
     "engagement": 0
   },
   {
@@ -956,7 +1004,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/automationsoftware/ai-based-system-writes-robot-program-from-operator-description",
     "author": null,
     "published_at": "2026-11-23T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458717+00:00",
+    "collected_at": "2026-12-18T12:14:23.390964+00:00",
     "engagement": 0
   },
   {
@@ -968,7 +1016,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/article/metalfinishing/the-10-grinding-wheel-safety-checkpoints",
     "author": null,
     "published_at": "2026-11-23T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458724+00:00",
+    "collected_at": "2026-12-18T12:14:23.390972+00:00",
     "engagement": 0
   },
   {
@@ -980,7 +1028,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/news/welding/trumpf-speeds-up-welding-of-thick-steel-components",
     "author": null,
     "published_at": "2026-11-20T12:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458730+00:00",
+    "collected_at": "2026-12-18T12:14:23.390980+00:00",
     "engagement": 0
   },
   {
@@ -992,7 +1040,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/automationsoftware/eci-software-solutions-acquires-unipoint-software",
     "author": null,
     "published_at": "2026-11-20T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458737+00:00",
+    "collected_at": "2026-12-18T12:14:23.390989+00:00",
     "engagement": 0
   },
   {
@@ -1004,7 +1052,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/news/fabricating/ont-based-universal-fabricating-opens-expanded-texas-facility",
     "author": null,
     "published_at": "2026-11-20T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458743+00:00",
+    "collected_at": "2026-12-18T12:14:23.390997+00:00",
     "engagement": 0
   },
   {
@@ -1016,7 +1064,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/thinking-about-automating-your-machine-shop",
     "author": null,
     "published_at": "2026-11-20T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458749+00:00",
+    "collected_at": "2026-12-18T12:14:23.391005+00:00",
     "engagement": 0
   },
   {
@@ -1028,7 +1076,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/article/fabricating/audacious-goals-drive-growth-at-albertas-southland-trailers",
     "author": null,
     "published_at": "2026-11-19T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458757+00:00",
+    "collected_at": "2026-12-18T12:14:23.391015+00:00",
     "engagement": 0
   },
   {
@@ -1040,7 +1088,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/automationsoftware/global-shop-solutions-announces-passing-of-founder",
     "author": null,
     "published_at": "2026-11-18T10:35:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458763+00:00",
+    "collected_at": "2026-12-18T12:14:23.391023+00:00",
     "engagement": 0
   },
   {
@@ -1052,7 +1100,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/canadas-aerospace-boom-inside-magellan-aerospace-winnipeg",
     "author": null,
     "published_at": "2026-11-18T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458771+00:00",
+    "collected_at": "2026-12-18T12:14:23.391032+00:00",
     "engagement": 0
   },
   {
@@ -1064,7 +1112,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/thread-tap-design-extends-tool-life-for-blind-and-through-holes",
     "author": null,
     "published_at": "2026-11-17T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458777+00:00",
+    "collected_at": "2026-12-18T12:14:23.391039+00:00",
     "engagement": 0
   },
   {
@@ -1076,7 +1124,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/blog/automationsoftware/effective-tech-adoption-demands-mindful-implementation",
     "author": null,
     "published_at": "2026-11-17T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458783+00:00",
+    "collected_at": "2026-12-18T12:14:23.391046+00:00",
     "engagement": 0
   },
   {
@@ -1088,7 +1136,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/blog/fabricating/amada-celebrates-80-years-of-change-in-metal-fabrication",
     "author": null,
     "published_at": "2026-11-16T12:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458790+00:00",
+    "collected_at": "2026-12-18T12:14:23.391055+00:00",
     "engagement": 0
   },
   {
@@ -1100,7 +1148,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/cuttingtools/tungaloy-earns-jta-awards-for-drilling-innovation-environmental-performance",
     "author": null,
     "published_at": "2026-11-16T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458797+00:00",
+    "collected_at": "2026-12-18T12:14:23.391063+00:00",
     "engagement": 0
   },
   {
@@ -1112,7 +1160,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/blog/automationsoftware/think-profits-earned-not-parts-produced",
     "author": null,
     "published_at": "2026-11-16T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458803+00:00",
+    "collected_at": "2026-12-18T12:14:23.391070+00:00",
     "engagement": 0
   },
   {
@@ -1124,7 +1172,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/high-feed-milling-cutter-improves-chip-removal-and-cooling",
     "author": null,
     "published_at": "2026-11-13T14:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458811+00:00",
+    "collected_at": "2026-12-18T12:14:23.391079+00:00",
     "engagement": 0
   },
   {
@@ -1136,7 +1184,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/fabricating/coil-handler-moves-steel-coils-up-to-40000-lbs-without-the-crane",
     "author": null,
     "published_at": "2026-11-13T12:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458817+00:00",
+    "collected_at": "2026-12-18T12:14:23.391086+00:00",
     "engagement": 0
   },
   {
@@ -1148,7 +1196,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/self-learning-control-system-stabilizes-metal-3d-printing-builds",
     "author": null,
     "published_at": "2026-11-13T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458824+00:00",
+    "collected_at": "2026-12-18T12:14:23.391094+00:00",
     "engagement": 0
   },
   {
@@ -1160,7 +1208,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/metalfinishing/metal-surface-preparation-product-eliminates-grinding-blasting",
     "author": null,
     "published_at": "2026-11-13T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458831+00:00",
+    "collected_at": "2026-12-18T12:14:23.391104+00:00",
     "engagement": 0
   },
   {
@@ -1172,7 +1220,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/article/cuttingtools/rethinking-turnkey-competence",
     "author": null,
     "published_at": "2026-11-13T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458838+00:00",
+    "collected_at": "2026-12-18T12:14:23.391112+00:00",
     "engagement": 0
   },
   {
@@ -1184,7 +1232,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/internal-gear-grinding-machine-handles-ring-gears-up-to-350-mm",
     "author": null,
     "published_at": "2026-11-12T14:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458847+00:00",
+    "collected_at": "2026-12-18T12:14:23.391120+00:00",
     "engagement": 0
   },
   {
@@ -1196,7 +1244,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/automationsoftware/software-tracks-parts-stock-and-tools-for-small-fabrication-and-machine-shops",
     "author": null,
     "published_at": "2026-11-12T12:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458854+00:00",
+    "collected_at": "2026-12-18T12:14:23.391129+00:00",
     "engagement": 0
   },
   {
@@ -1208,7 +1256,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/hss-e-reamers-offer-carbide-level-performance-at-lower-cost",
     "author": null,
     "published_at": "2026-11-12T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458860+00:00",
+    "collected_at": "2026-12-18T12:14:23.391137+00:00",
     "engagement": 0
   },
   {
@@ -1220,7 +1268,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/healthsafety/enclosures-contain-airborne-particulate",
     "author": null,
     "published_at": "2026-11-12T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458868+00:00",
+    "collected_at": "2026-12-18T12:14:23.391147+00:00",
     "engagement": 0
   },
   {
@@ -1232,7 +1280,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/metalworking/manufacturers-eyeing-growth-in-2027-says-survey",
     "author": null,
     "published_at": "2026-11-12T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458874+00:00",
+    "collected_at": "2026-12-18T12:14:23.391155+00:00",
     "engagement": 0
   },
   {
@@ -1244,7 +1292,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/mini-spring-swing-clamps-are-designed-for-small-workpieces",
     "author": null,
     "published_at": "2026-11-11T14:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458880+00:00",
+    "collected_at": "2026-12-18T12:14:23.391164+00:00",
     "engagement": 0
   },
   {
@@ -1256,7 +1304,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/fabricating/handheld-laser-cleaning-system-designed-for-shops-dropping-abrasive-blasting",
     "author": null,
     "published_at": "2026-11-11T12:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458888+00:00",
+    "collected_at": "2026-12-18T12:14:23.391173+00:00",
     "engagement": 0
   },
   {
@@ -1268,55 +1316,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/healthsafety/new-cutting-wheel-welding-helmet-developed",
     "author": null,
     "published_at": "2026-11-11T10:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458895+00:00",
-    "engagement": 0
-  },
-  {
-    "source": "rss:https://www.canadianmetalworking.com/rss",
-    "source_type": "rss",
-    "external_id": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/news/healthsafety/structural-steel-fabricators-association-releases-shop-safety-guide",
-    "title": "Structural steel fabricators association releases shop safety guide",
-    "body": "The Ontario Structural Steel Fabricators Association launched its OSSFA Shop Safety Guide, an industry-developed best-practice framework.",
-    "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/news/healthsafety/structural-steel-fabricators-association-releases-shop-safety-guide",
-    "author": null,
-    "published_at": "2026-11-11T09:20:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458901+00:00",
-    "engagement": 0
-  },
-  {
-    "source": "rss:https://www.canadianmetalworking.com/rss",
-    "source_type": "rss",
-    "external_id": "https://www.canadianmetalworking.com/canadianmetalworking/news/metalworking/cortec-marks-50th-year-in-corrosion-inhibitor-technology-1",
-    "title": "Cortec marks 50th year in corrosion inhibitor technology",
-    "body": "The company has grown from a Minnesota garage to a distribution network in 113 countries.",
-    "url": "https://www.canadianmetalworking.com/canadianmetalworking/news/metalworking/cortec-marks-50th-year-in-corrosion-inhibitor-technology-1",
-    "author": null,
-    "published_at": "2026-11-11T08:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458909+00:00",
-    "engagement": 0
-  },
-  {
-    "source": "rss:https://www.canadianmetalworking.com/rss",
-    "source_type": "rss",
-    "external_id": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/blog/management/shutdown-problem-breakdown",
-    "title": "Shutdown (problem) breakdown",
-    "body": "Taking an eight-day shutdown to unstick a problem and expose a system weakness.",
-    "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/blog/management/shutdown-problem-breakdown",
-    "author": null,
-    "published_at": "2026-11-11T06:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458915+00:00",
-    "engagement": 0
-  },
-  {
-    "source": "rss:https://www.canadianmetalworking.com/rss",
-    "source_type": "rss",
-    "external_id": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/news/management/honda-invests-166-million-to-expand-hybrid-vehicle-production-in-ontario",
-    "title": "Honda invests $166 million to expand hybrid vehicle production in Ontario",
-    "body": "Honda is investing $166 million in its Alliston, Ont., facilities to expand hybrid and gasoline vehicle production and reintroduce engine manufacturing.",
-    "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/news/management/honda-invests-166-million-to-expand-hybrid-vehicle-production-in-ontario",
-    "author": null,
-    "published_at": "2026-11-10T14:00:00-06:00",
-    "collected_at": "2026-12-17T12:37:51.458921+00:00",
+    "collected_at": "2026-12-18T12:14:23.391181+00:00",
     "engagement": 0
   }
 ]
