@@ -1,34 +1,34 @@
 # Manufacturing Content Opportunity Report
 
-Generated: 2026-12-18T12:14:22.776639+00:00
+Generated: 2026-12-19T11:40:08.416697+00:00
 
 - Raw signals collected: 110
 - Normalized: 110
-- Relevant (after filtering): 11
-- After deduplication: 11
+- Relevant (after filtering): 12
+- After deduplication: 12
 
 ## Problem Signals
 
 - Raw signals: 110
-- Relevant signals: 11
+- Relevant signals: 12
 - Problem signals: 1
-- Problem signal rate: 9.1%
+- Problem signal rate: 8.3%
 
 ## Top Content Opportunities
 
 ### #1 — 5 tips for maximizing 5-axis productivity through better workholding
 - Topic: Cnc Machining
 - Signal Type: Surface Problem
-- Problem Score: 62.0
+- Problem Score: 61.67
 - Heat Score: 0.0
 - Relevance Score: 56
-- Opportunity Score: 45.0
+- Opportunity Score: 44.84
 - Score Reasons:
   - troubleshooting language detected
   - defect/failure term detected
   - technical specificity detected (5-axis)
   - no engagement signal
-  - published 7d ago (aging)
+  - published 8d ago (aging)
 - Source: rss:https://www.canadianmetalworking.com/rss
 - Published: 2026-12-11T06:00:00-06:00
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/5-tips-for-maximizing-5-axis-productivity-through-better-workholding
@@ -92,7 +92,7 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 - Problem Coverage: page_existence=unknown; topical_match=unknown; problem_match=unknown; performance=-
   - NOTE: Coverage could not be determined because no site inventory and no first-party GSC page evidence were available. This does NOT mean the topic is uncovered or that no content exists — absence of evidence is not evidence of absence.
 
-## Cnc Machining (11)
+## Cnc Machining (12)
 
 ### [HIGH] 5-axis vertical milling machine’s design offers stability
 - Type: question
@@ -111,7 +111,7 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 ### [HIGH] 5 tips for maximizing 5-axis productivity through better workholding
 - Type: surface_problem
 - Relevance score: 0.56
-- Problem score: 62.0
+- Problem score: 61.67
 - Opportunity rank: 1
 - Source: rss:https://www.canadianmetalworking.com/rss
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/5-tips-for-maximizing-5-axis-productivity-through-better-workholding
@@ -123,6 +123,13 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 - Source: rss:https://www.canadianmetalworking.com/rss
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/why-your-proven-cnc-programs-still-need-a-toolpath-audit
 - Matched: cnc, help, why
+
+### [HIGH] Horizontal turning center uses twin turrets to machine large components
+- Type: material_problem
+- Relevance score: 0.51
+- Source: rss:https://www.canadianmetalworking.com/rss
+- URL: https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/horizontal-turning-center-uses-twin-turrets-to-machine-large-components
+- Matched: material, spindle
 
 ### [HIGH] CMM software adds support for 5-axis scanning probes
 - Type: quality_problem
