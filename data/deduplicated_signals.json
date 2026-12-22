@@ -9,7 +9,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/5-axis-vertical-milling-machines-design-offers-stability",
     "author": null,
     "published_at": "2026-12-15T06:00:00-06:00",
-    "collected_at": "2026-12-21T14:35:55.443236+00:00",
+    "collected_at": "2026-12-22T13:41:25.983885+00:00",
     "signal_type": "question",
     "priority": "high",
     "relevance_score": 0.57,
@@ -20,15 +20,15 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 45.0,
-    "opportunity_score": 36.75,
+    "problem_score": 44.98,
+    "opportunity_score": 36.74,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "troubleshooting language detected",
       "technical specificity detected (5-axis, machin, milling)",
       "no engagement signal",
-      "published 6d ago (fresh)"
+      "published 7d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -44,7 +44,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/barrel-conical-milling-tool-combines-two-geometries-for-complex-profiling",
     "author": null,
     "published_at": "2026-12-03T06:00:00-06:00",
-    "collected_at": "2026-12-21T14:35:55.443443+00:00",
+    "collected_at": "2026-12-22T13:41:25.984133+00:00",
     "signal_type": "tooling_problem",
     "priority": "high",
     "relevance_score": 0.57,
@@ -55,14 +55,14 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 21.3,
-    "opportunity_score": 24.9,
+    "problem_score": 20.98,
+    "opportunity_score": 24.74,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (5-axis, milling)",
       "no engagement signal",
-      "published 18d ago (aging)"
+      "published 19d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -78,7 +78,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/5-tips-for-maximizing-5-axis-productivity-through-better-workholding",
     "author": null,
     "published_at": "2026-12-11T06:00:00-06:00",
-    "collected_at": "2026-12-21T14:35:55.443307+00:00",
+    "collected_at": "2026-12-22T13:41:25.983954+00:00",
     "signal_type": "surface_problem",
     "priority": "high",
     "relevance_score": 0.56,
@@ -89,8 +89,8 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 60.96,
-    "opportunity_score": 44.48,
+    "problem_score": 60.64,
+    "opportunity_score": 44.32,
     "is_problem_signal": true,
     "opportunity_rank": 1,
     "score_reasons": [
@@ -98,7 +98,7 @@
       "defect/failure term detected",
       "technical specificity detected (5-axis)",
       "no engagement signal",
-      "published 10d ago (aging)"
+      "published 11d ago (aging)"
     ],
     "content_brief": {
       "problem": "5 tips for maximizing 5-axis productivity through better workholding",
@@ -182,7 +182,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/why-your-proven-cnc-programs-still-need-a-toolpath-audit",
     "author": null,
     "published_at": "2026-11-26T06:00:00-06:00",
-    "collected_at": "2026-12-21T14:35:55.443572+00:00",
+    "collected_at": "2026-12-22T13:41:25.984317+00:00",
     "signal_type": "question",
     "priority": "high",
     "relevance_score": 0.56,
@@ -193,8 +193,8 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 55.96,
-    "opportunity_score": 41.98,
+    "problem_score": 55.64,
+    "opportunity_score": 41.82,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
@@ -202,7 +202,7 @@
       "troubleshooting language detected",
       "technical specificity detected (cnc)",
       "no engagement signal",
-      "published 25d ago (aging)"
+      "published 26d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -218,7 +218,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/horizontal-turning-center-uses-twin-turrets-to-machine-large-components",
     "author": null,
     "published_at": "2026-12-18T12:00:00-06:00",
-    "collected_at": "2026-12-21T14:35:55.443090+00:00",
+    "collected_at": "2026-12-22T13:41:25.983717+00:00",
     "signal_type": "material_problem",
     "priority": "high",
     "relevance_score": 0.51,
@@ -236,7 +236,7 @@
       "troubleshooting language detected",
       "technical specificity detected (machin, spindle)",
       "no engagement signal",
-      "published 3d ago (fresh)"
+      "published 4d ago (fresh)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -252,7 +252,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/measurement/cmm-software-adds-support-for-5-axis-scanning-probes",
     "author": null,
     "published_at": "2026-11-30T10:00:00-06:00",
-    "collected_at": "2026-12-21T14:35:55.443507+00:00",
+    "collected_at": "2026-12-22T13:41:25.984223+00:00",
     "signal_type": "quality_problem",
     "priority": "high",
     "relevance_score": 0.51,
@@ -262,14 +262,14 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 17.35,
-    "opportunity_score": 21.43,
+    "problem_score": 17.03,
+    "opportunity_score": 21.27,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (5-axis)",
       "no engagement signal",
-      "published 21d ago (aging)"
+      "published 22d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -285,7 +285,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/automationsoftware/free-browser-tool-nests-dxf-parts-for-plasma-laser-and-waterjet-tables",
     "author": null,
     "published_at": "2026-11-24T08:00:00-06:00",
-    "collected_at": "2026-12-21T14:35:55.443626+00:00",
+    "collected_at": "2026-12-22T13:41:25.984395+00:00",
     "signal_type": "tooling_problem",
     "priority": "high",
     "relevance_score": 0.51,
@@ -295,14 +295,14 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 15.33,
-    "opportunity_score": 20.41,
+    "problem_score": 15.0,
+    "opportunity_score": 20.25,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (cnc)",
       "no engagement signal",
-      "published 27d ago (aging)"
+      "published 28d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -318,7 +318,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/high-feed-milling-cutter-improves-chip-removal-and-cooling",
     "author": null,
     "published_at": "2026-11-13T14:00:00-06:00",
-    "collected_at": "2026-12-21T14:35:55.443740+00:00",
+    "collected_at": "2026-12-22T13:41:25.984568+00:00",
     "signal_type": "tooling_problem",
     "priority": "high",
     "relevance_score": 0.51,
@@ -335,7 +335,7 @@
     "score_reasons": [
       "technical specificity detected (cooling, milling)",
       "no engagement signal",
-      "published 38d ago (stale)"
+      "published 39d ago (stale)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -351,7 +351,7 @@
     "url": "https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/cnc-mill-delivers-high-speed-machining-in-a-compact-footprint",
     "author": null,
     "published_at": "2026-12-09T12:00:00-06:00",
-    "collected_at": "2026-12-21T14:35:55.443337+00:00",
+    "collected_at": "2026-12-22T13:41:25.983981+00:00",
     "signal_type": "other",
     "priority": "medium",
     "relevance_score": 0.58,
@@ -362,14 +362,14 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 23.38,
-    "opportunity_score": 26.19,
+    "problem_score": 23.06,
+    "opportunity_score": 26.03,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (cnc, machin, spindle)",
       "no engagement signal",
-      "published 12d ago (aging)"
+      "published 13d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -385,7 +385,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/fabricating/cnc-fibre-laser-available-in-3kw-and-6kw-laser-power-options",
     "author": null,
     "published_at": "2026-12-01T12:00:00-06:00",
-    "collected_at": "2026-12-21T14:35:55.443481+00:00",
+    "collected_at": "2026-12-22T13:41:25.984187+00:00",
     "signal_type": "recommendation",
     "priority": "medium",
     "relevance_score": 0.51,
@@ -395,14 +395,14 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 17.71,
-    "opportunity_score": 21.61,
+    "problem_score": 17.39,
+    "opportunity_score": 21.45,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (cnc)",
       "no engagement signal",
-      "published 20d ago (aging)"
+      "published 21d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -418,7 +418,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/fabricating/cnc-tube-cutterbeveler-offers-eight-axes-for-round-angle-and-h-beam-sections",
     "author": null,
     "published_at": "2026-12-07T12:00:00-06:00",
-    "collected_at": "2026-12-21T14:35:55.443391+00:00",
+    "collected_at": "2026-12-22T13:41:25.984058+00:00",
     "signal_type": "other",
     "priority": "medium",
     "relevance_score": 0.46,
@@ -427,14 +427,14 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 22.71,
-    "opportunity_score": 22.86,
+    "problem_score": 22.39,
+    "opportunity_score": 22.7,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (cnc, machin)",
       "no engagement signal",
-      "published 14d ago (aging)"
+      "published 15d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
@@ -450,7 +450,7 @@
     "url": "https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/fabricating/large-format-5-axis-laser-cutting-cell-accommodates-workpiece-and-fixturing",
     "author": null,
     "published_at": "2026-11-25T12:00:00-06:00",
-    "collected_at": "2026-12-21T14:35:55.443584+00:00",
+    "collected_at": "2026-12-22T13:41:25.984334+00:00",
     "signal_type": "other",
     "priority": "medium",
     "relevance_score": 0.46,
@@ -459,14 +459,14 @@
     ],
     "engagement": 0,
     "heat_score": 0.0,
-    "problem_score": 15.71,
-    "opportunity_score": 19.36,
+    "problem_score": 15.39,
+    "opportunity_score": 19.2,
     "is_problem_signal": false,
     "opportunity_rank": null,
     "score_reasons": [
       "technical specificity detected (5-axis)",
       "no engagement signal",
-      "published 26d ago (aging)"
+      "published 27d ago (aging)"
     ],
     "content_brief": null,
     "search_evidence": null,
