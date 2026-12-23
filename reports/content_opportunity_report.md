@@ -1,6 +1,6 @@
 # Manufacturing Content Opportunity Report
 
-Generated: 2026-12-22T13:41:24.979047+00:00
+Generated: 2026-12-23T13:20:54.728360+00:00
 
 - Raw signals collected: 110
 - Normalized: 110
@@ -19,16 +19,16 @@ Generated: 2026-12-22T13:41:24.979047+00:00
 ### #1 — 5 tips for maximizing 5-axis productivity through better workholding
 - Topic: Cnc Machining
 - Signal Type: Surface Problem
-- Problem Score: 60.64
+- Problem Score: 60.31
 - Heat Score: 0.0
 - Relevance Score: 56
-- Opportunity Score: 44.32
+- Opportunity Score: 44.16
 - Score Reasons:
   - troubleshooting language detected
   - defect/failure term detected
   - technical specificity detected (5-axis)
   - no engagement signal
-  - published 11d ago (aging)
+  - published 12d ago (aging)
 - Source: rss:https://www.canadianmetalworking.com/rss
 - Published: 2026-12-11T06:00:00-06:00
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/5-tips-for-maximizing-5-axis-productivity-through-better-workholding
@@ -111,7 +111,7 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 ### [HIGH] 5 tips for maximizing 5-axis productivity through better workholding
 - Type: surface_problem
 - Relevance score: 0.56
-- Problem score: 60.64
+- Problem score: 60.31
 - Opportunity rank: 1
 - Source: rss:https://www.canadianmetalworking.com/rss
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/5-tips-for-maximizing-5-axis-productivity-through-better-workholding
