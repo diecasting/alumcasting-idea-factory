@@ -1,98 +1,40 @@
 # Manufacturing Content Opportunity Report
 
-Generated: 2026-12-23T13:20:54.728360+00:00
+Generated: 2026-12-24T13:29:32.469728+00:00
 
 - Raw signals collected: 110
 - Normalized: 110
-- Relevant (after filtering): 12
-- After deduplication: 12
+- Relevant (after filtering): 11
+- After deduplication: 11
 
 ## Problem Signals
 
 - Raw signals: 110
-- Relevant signals: 12
-- Problem signals: 1
-- Problem signal rate: 8.3%
+- Relevant signals: 11
+- Problem signals: 0
+- Problem signal rate: 0.0%
 
 ## Top Content Opportunities
 
-### #1 — 5 tips for maximizing 5-axis productivity through better workholding
-- Topic: Cnc Machining
-- Signal Type: Surface Problem
-- Problem Score: 60.31
-- Heat Score: 0.0
-- Relevance Score: 56
-- Opportunity Score: 44.16
-- Score Reasons:
-  - troubleshooting language detected
-  - defect/failure term detected
-  - technical specificity detected (5-axis)
-  - no engagement signal
-  - published 12d ago (aging)
-- Source: rss:https://www.canadianmetalworking.com/rss
-- Published: 2026-12-11T06:00:00-06:00
-- URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/5-tips-for-maximizing-5-axis-productivity-through-better-workholding
+_No problem signals met the opportunity threshold in this window._
 
 ## Content Opportunity Briefs
 
-### CONTENT OPPORTUNITY #1
-
-- Title: CNC Machining Surface Finish: Causes, Prevention and Solutions
-- Topic: Cnc Machining
-- Signal Type: Surface Problem
-- Audience: cnc_machinist
-- Search Intent: troubleshooting
-- Problem: 5 tips for maximizing 5-axis productivity through better workholding
-- Core Question: How can 5 tips for maximizing 5-axis productivity through better workholding be corrected?
-- Content Angle: defect_prevention
-- Priority: medium
-- Supporting Questions:
-  1. What causes Surface Finish during CNC machining?
-  2. How does tool overhang affect Surface Finish?
-  3. How does cutting speed affect Surface Finish?
-  4. Can workholding cause Surface Finish?
-  5. How can Surface Finish be reduced?
-  6. How does Surface Finish affect surface finish?
-- Suggested Outline:
-  1. Problem overview
-  2. Why the defect forms
-  3. Process-related causes
-  4. Material and application factors
-  5. How to diagnose the defect
-  6. Prevention methods
-  7. Corrective actions
-  8. Inspection checklist
-  9. Conclusion
-- Source: rss:https://www.canadianmetalworking.com/rss
-- URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/5-tips-for-maximizing-5-axis-productivity-through-better-workholding
+_No problem signals met the opportunity threshold in this window._
 
 ## Search Demand Evidence
 
 _First-party Google Search Console (GSC) evidence for the verified property. GSC impressions reflect performance for this property only — they are NOT third-party search volume and must not be read as total market demand. A query absent from GSC only means no matching first-party evidence was retrieved for the property / window._
 
-### CONTENT OPPORTUNITY #1 — Search Demand
-
-- Recommended Title: CNC Machining Surface Finish: Causes, Prevention and Solutions
-- Search Demand Status: unknown
-- GSC Available: no
-- Matching GSC Queries: none
-  - NOTE: No first-party GSC evidence was retrieved (GSC disabled or unavailable). This does NOT imply zero market demand.
+_No problem signals carried GSC search evidence in this run._
 
 ## Site Coverage & Content Gap
 
 _Deterministic site-coverage and content-gap check for problem signals. Coverage is judged from first-party GSC page evidence (when available) and the site sitemap inventory. "unknown" means the evidence required to decide coverage was not available in this run — it is NOT a statement that no content exists or that the topic is uncovered._
 
-### CONTENT OPPORTUNITY #1 — Site Coverage
+_No problem signals carried site-coverage evidence in this run._
 
-- Recommended Title: CNC Machining Surface Finish: Causes, Prevention and Solutions
-- Site Coverage: unknown
-- Content Gap Status: unknown
-- Coverage Confidence: unknown
-- Coverage Sources: sitemap
-- Problem Coverage: page_existence=unknown; topical_match=unknown; problem_match=unknown; performance=-
-  - NOTE: Coverage could not be determined because no site inventory and no first-party GSC page evidence were available. This does NOT mean the topic is uncovered or that no content exists — absence of evidence is not evidence of absence.
-
-## Cnc Machining (12)
+## Cnc Machining (11)
 
 ### [HIGH] 5-axis vertical milling machine’s design offers stability
 - Type: question
@@ -111,8 +53,6 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 ### [HIGH] 5 tips for maximizing 5-axis productivity through better workholding
 - Type: surface_problem
 - Relevance score: 0.56
-- Problem score: 60.31
-- Opportunity rank: 1
 - Source: rss:https://www.canadianmetalworking.com/rss
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/5-tips-for-maximizing-5-axis-productivity-through-better-workholding
 - Matched: 5-axis, finish, surface
@@ -144,13 +84,6 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 - Source: rss:https://www.canadianmetalworking.com/rss
 - URL: https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/automationsoftware/free-browser-tool-nests-dxf-parts-for-plasma-laser-and-waterjet-tables
 - Matched: cnc, tool
-
-### [HIGH] High-feed milling cutter improves chip removal and cooling
-- Type: tooling_problem
-- Relevance score: 0.51
-- Source: rss:https://www.canadianmetalworking.com/rss
-- URL: https://www.canadianmetalworking.com/canadianmetalworking/product/cuttingtools/high-feed-milling-cutter-improves-chip-removal-and-cooling
-- Matched: cooling, milling
 
 ### [MEDIUM] CNC mill delivers high-speed machining in a compact footprint
 - Type: other
