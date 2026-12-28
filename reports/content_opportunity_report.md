@@ -1,16 +1,16 @@
 # Manufacturing Content Opportunity Report
 
-Generated: 2026-12-27T12:51:08.519899+00:00
+Generated: 2026-12-28T15:53:12.783353+00:00
 
 - Raw signals collected: 110
 - Normalized: 110
-- Relevant (after filtering): 11
-- After deduplication: 11
+- Relevant (after filtering): 12
+- After deduplication: 12
 
 ## Problem Signals
 
 - Raw signals: 110
-- Relevant signals: 11
+- Relevant signals: 12
 - Problem signals: 0
 - Problem signal rate: 0.0%
 
@@ -34,7 +34,7 @@ _Deterministic site-coverage and content-gap check for problem signals. Coverage
 
 _No problem signals carried site-coverage evidence in this run._
 
-## Cnc Machining (11)
+## Cnc Machining (12)
 
 ### [HIGH] 5-axis vertical milling machine’s design offers stability
 - Type: question
@@ -91,6 +91,13 @@ _No problem signals carried site-coverage evidence in this run._
 - Source: rss:https://www.canadianmetalworking.com/rss
 - URL: https://www.canadianmetalworking.com/canadianmetalworking/product/metalworking/cnc-mill-delivers-high-speed-machining-in-a-compact-footprint
 - Matched: cnc, cnc mill, spindle
+
+### [MEDIUM] 5-axis machine cuts, bevels pipe up to 630 mm
+- Type: other
+- Relevance score: 0.52
+- Source: rss:https://www.canadianmetalworking.com/rss
+- URL: https://www.canadianmetalworking.com/canadianfabricatingandwelding/product/fabricating/5-axis-machine-cuts-bevels-pipe-up-to-630-mm
+- Matched: 5-axis, cnc
 
 ### [MEDIUM] CNC fibre laser available in 3kW and 6kW laser power options
 - Type: recommendation
