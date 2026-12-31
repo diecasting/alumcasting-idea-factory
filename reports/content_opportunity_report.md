@@ -1,6 +1,6 @@
 # Manufacturing Content Opportunity Report
 
-Generated: 2026-12-30T13:51:22.735264+00:00
+Generated: 2026-12-31T14:03:59.706863+00:00
 
 - Raw signals collected: 110
 - Normalized: 110
